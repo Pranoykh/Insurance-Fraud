@@ -1,0 +1,1101 @@
+claim_id,policy_age_months,age_of_insured,days_to_file_claim,claim_amount,injury_type,police_report_filed,witnesses_count,claim_history_previous,auto_accident_type,vehicle_year,vehicle_category,total_medical_expenses,num_supporting_documents,physician_visits,physical_therapy_visits,prior_claims,diagnosis_duration_days,claim_status_time,injury_location,report_timing_hours,permanent_disability_claim,income_category,marital_status,fraud
+20000,12,65,9,17049,Whiplash,1,3,2,Single-vehicle,2019,4-door Car,19355.86,2,11,13,2,38,18,Multiple,,0,Medium,Married,0
+20001,77,69,28,1425,Neck Injury,1,,1,Rear-end,2019,Truck,1145.91,3,5,10,1,56,26,Multiple,2,0,Low,Widowed,0
+20002,38,60,89,99800,Neck Injury,0,,2,Side-impact,2023,SUV,62937.04,2,1,0,2,16,127,Leg,9,0,Low,Divorced,1
+20003,180,59,3,40920,Whiplash,1,1,0,Front-end,2023,Truck,35901.41,4,12,17,0,86,56,Leg,6,0,Low,Married,0
+20004,151,74,23,21622,Neck Injury,1,3,1,Side-impact,2016,4-door Car,14826.7,3,5,17,1,167,48,Multiple,3,0,Medium,Single,0
+20005,226,25,5,42120,Multiple Injuries,0,3,0,Front-end,2011,SUV,34995.84,6,9,16,0,94,85,Neck,,0,Medium,Widowed,0
+20006,1,66,43,136225,Whiplash,1,,4,Single-vehicle,2018,SUV,98195.7,1,2,1,4,58,71,Arm,18,1,Low,Single,1
+20007,230,71,26,21153,Back Strain,1,,2,Front-end,2018,Van,24710.29,2,13,15,2,47,83,Multiple,1,0,Medium,Married,0
+20008,199,64,23,14182,Back Strain,1,3,2,Single-vehicle,2018,4-door Car,11686.71,6,9,3,2,93,43,Neck,,0,Low,Single,0
+20009,116,22,52,23574,Whiplash,0,1,5,Rear-end,2013,Truck,9597.41,1,5,2,5,40,92,Leg,16,1,Medium,Widowed,1
+20010,192,21,22,43824,Back Strain,1,,1,Front-end,2016,Truck,45442.34,8,15,3,1,93,39,Back,,0,Low,Widowed,0
+20011,225,53,4,4315,Back Strain,1,1,0,Rollover,2010,2-door Car,4987.36,8,5,5,0,134,77,Arm,6,0,Medium,Widowed,0
+20012,184,79,24,37422,Multiple Injuries,1,1,1,Side-impact,2018,2-door Car,27341.28,2,11,17,1,45,55,Multiple,,0,Low,Married,0
+20013,9,63,40,110847,Neck Injury,0,,2,Side-impact,2021,SUV,67582.39,3,5,2,2,43,110,Arm,9,0,Low,Divorced,1
+20014,198,77,3,1610,Multiple Injuries,1,1,0,Front-end,2017,Van,1485.35,6,6,4,0,119,23,Multiple,2,0,Low,Divorced,0
+20015,32,78,29,9800,Neck Injury,1,3,2,Rear-end,2017,2-door Car,6794.03,4,11,6,2,117,41,Arm,6,0,Medium,Single,0
+20016,99,28,43,47357,Whiplash,1,1,2,Front-end,2012,SUV,16856.11,1,5,0,2,33,179,Neck,18,0,Medium,Married,1
+20017,176,24,12,37692,Fracture,1,3,2,Side-impact,2015,SUV,26110.45,3,15,5,2,75,67,Back,,0,High,Single,0
+20018,15,72,16,15577,Neck Injury,0,2,1,Front-end,2022,Van,17015.1,8,5,7,1,36,39,Arm,2,0,High,Divorced,0
+20019,35,74,9,12702,Neck Injury,1,1,0,Rear-end,2013,Truck,12167.79,4,13,10,0,141,80,Neck,,0,High,Married,0
+20020,23,78,22,22639,Fracture,1,1,2,Side-impact,2016,Van,25809.1,6,6,13,2,113,66,Multiple,4,0,Medium,Widowed,0
+20021,6,37,10,14774,Whiplash,1,3,1,Front-end,2020,Van,12986.24,5,12,6,1,160,75,Multiple,6,0,Medium,Single,0
+20022,198,33,22,21343,Fracture,1,,0,Rollover,2021,Truck,13397.6,5,11,2,0,146,68,Back,4,0,Low,Single,0
+20023,226,67,29,7985,Multiple Injuries,1,,2,Single-vehicle,2018,SUV,7272.54,2,10,7,2,61,73,Arm,,0,High,Widowed,0
+20024,146,46,29,11430,Neck Injury,1,2,0,Front-end,2013,SUV,12617.78,4,14,16,0,154,45,Multiple,,0,Low,Married,0
+20025,50,64,29,61086,Multiple Injuries,0,1,4,Rollover,2010,Truck,34898.77,3,1,0,4,36,129,Neck,19,1,Medium,Divorced,1
+20026,224,75,27,28460,Back Strain,1,3,0,Rollover,2021,4-door Car,25413.01,4,8,15,0,37,64,Multiple,5,0,High,Single,0
+20027,157,54,22,2776,Fracture,0,2,0,Front-end,2023,2-door Car,1749.35,5,7,6,0,146,56,Arm,3,0,Low,Single,0
+20028,95,32,21,5496,Fracture,1,1,0,Front-end,2013,SUV,3955.01,2,11,4,0,91,31,Back,,0,High,Single,0
+20029,47,79,10,8084,Neck Injury,1,3,2,Single-vehicle,2021,2-door Car,9254.69,5,8,6,2,49,90,Multiple,5,0,Low,Divorced,0
+20030,175,41,3,34158,Neck Injury,1,,1,Single-vehicle,2020,Van,37348.31,2,8,11,1,147,34,Arm,5,0,Medium,Widowed,0
+20031,157,35,11,17088,Fracture,1,,1,Side-impact,2012,SUV,12753.08,5,11,19,1,127,58,Leg,,0,Medium,Divorced,0
+20032,185,74,9,37424,Fracture,0,1,0,Side-impact,2013,SUV,38623.24,5,10,7,0,151,77,Multiple,,0,Medium,Widowed,0
+20033,94,45,24,37070,Back Strain,1,2,1,Rollover,2013,SUV,27833.72,2,13,6,1,110,30,Multiple,6,0,High,Divorced,0
+20034,219,30,10,15908,Whiplash,1,3,2,Single-vehicle,2023,SUV,10753.01,2,2,17,2,104,31,Arm,6,0,Medium,Widowed,0
+20035,19,34,28,32308,Whiplash,0,,1,Single-vehicle,2013,Truck,20820.87,7,12,1,1,68,34,Multiple,2,0,High,Married,0
+20036,103,46,30,30014,Multiple Injuries,1,2,1,Rear-end,2012,4-door Car,28248.51,2,11,3,1,83,42,Neck,,0,Medium,Widowed,0
+20037,126,36,2,16170,Neck Injury,1,,1,Side-impact,2012,2-door Car,10392.59,3,6,20,1,180,40,Neck,4,0,Low,Divorced,0
+20038,217,54,30,19914,Neck Injury,1,2,2,Single-vehicle,2016,SUV,16757.73,4,10,17,2,156,71,Neck,,0,Low,Married,0
+20039,220,73,19,39477,Fracture,1,3,1,Rollover,2019,2-door Car,37335.3,8,14,5,1,150,81,Arm,2,0,Medium,Widowed,0
+20040,177,24,28,11539,Fracture,1,2,2,Single-vehicle,2011,2-door Car,13467.35,8,14,17,2,39,73,Multiple,,0,Medium,Widowed,0
+20041,67,43,89,135676,Multiple Injuries,1,,3,Side-impact,2020,4-door Car,58819.36,1,3,1,3,54,154,Leg,4,0,High,Single,1
+20042,29,32,27,8435,Back Strain,1,,0,Rollover,2018,4-door Car,7583.28,7,6,16,0,99,68,Multiple,3,0,High,Married,0
+20043,76,67,26,28193,Neck Injury,1,2,0,Single-vehicle,2015,Van,21700.25,4,15,18,0,178,77,Arm,3,0,Medium,Divorced,0
+20044,184,33,19,26098,Neck Injury,1,1,1,Rear-end,2019,Truck,27319.99,7,14,12,1,128,34,Neck,,0,High,Widowed,0
+20045,19,46,29,24615,Fracture,0,1,4,Single-vehicle,2020,2-door Car,15055.27,3,1,1,4,53,166,Multiple,13,1,Low,Married,1
+20046,79,32,24,6923,Neck Injury,1,,2,Front-end,2014,Truck,7077.62,2,9,5,2,106,18,Back,,0,Low,Widowed,0
+20047,208,29,6,12473,Fracture,0,3,2,Front-end,2022,Van,9286.12,6,4,7,2,148,47,Back,5,0,Low,Widowed,0
+20048,156,37,21,28807,Neck Injury,1,2,0,Rear-end,2021,Truck,34557.57,8,9,3,0,90,63,Leg,4,0,Low,Single,0
+20049,196,49,27,19756,Fracture,1,,1,Rear-end,2022,Van,14449.59,3,11,8,1,65,27,Leg,5,0,High,Married,0
+20050,38,40,63,51042,Back Strain,0,1,4,Side-impact,2011,Truck,36507.09,2,4,1,4,57,116,Multiple,4,0,Medium,Single,1
+20051,9,34,18,9099,Neck Injury,1,3,1,Single-vehicle,2018,4-door Car,8650.75,8,12,11,1,57,44,Neck,4,0,High,Widowed,0
+20052,83,59,14,8646,Fracture,0,2,1,Single-vehicle,2018,4-door Car,5789.99,3,10,4,1,129,73,Arm,5,0,High,Single,0
+20053,163,44,9,3144,Neck Injury,1,,1,Side-impact,2016,2-door Car,3679.53,8,7,3,1,124,84,Arm,5,0,Low,Married,0
+20054,158,80,1,4314,Back Strain,1,,0,Single-vehicle,2022,2-door Car,4625.41,3,3,17,0,83,90,Leg,6,0,Low,Married,0
+20055,210,29,4,44323,Whiplash,1,,1,Rear-end,2018,Truck,47602.49,3,11,10,1,34,37,Arm,1,0,Medium,Single,0
+20056,62,78,20,3841,Whiplash,1,3,2,Rear-end,2017,SUV,2999.74,7,2,1,2,152,66,Multiple,,0,Low,Single,0
+20057,80,60,84,148748,Fracture,1,1,4,Side-impact,2016,Truck,78369.03,3,1,2,4,17,171,Leg,24,1,Medium,Widowed,1
+20058,30,38,14,21481,Back Strain,1,1,2,Single-vehicle,2022,2-door Car,24784.58,2,3,2,2,53,70,Multiple,,0,High,Divorced,0
+20059,111,40,28,44603,Whiplash,1,3,0,Front-end,2013,Van,52677.89,6,6,11,0,56,88,Leg,1,0,Low,Divorced,0
+20060,212,45,28,37763,Neck Injury,1,3,2,Rear-end,2015,4-door Car,37219.95,2,11,8,2,37,38,Back,6,0,High,Widowed,0
+20061,95,60,13,29053,Back Strain,1,,5,Side-impact,2010,Van,14814.6,2,2,1,5,29,113,Neck,19,0,High,Single,1
+20062,175,45,16,40785,Whiplash,1,,2,Rear-end,2019,4-door Car,27256.23,5,3,9,2,154,82,Leg,,0,Low,Married,0
+20063,80,38,4,1506,Fracture,1,1,1,Rear-end,2010,SUV,1384.84,3,10,17,1,120,24,Multiple,5,0,Medium,Widowed,0
+20064,112,36,4,27544,Neck Injury,0,3,1,Front-end,2016,4-door Car,30276.79,4,3,13,1,57,46,Leg,3,0,Low,Single,0
+20065,35,51,17,13707,Whiplash,1,3,2,Side-impact,2022,Truck,14927.23,3,3,4,2,95,40,Arm,,0,High,Widowed,0
+20066,231,54,21,42634,Fracture,1,3,1,Rollover,2014,2-door Car,29441.95,2,9,14,1,107,50,Neck,2,0,Medium,Divorced,0
+20067,111,25,88,137924,Whiplash,0,,5,Front-end,2017,2-door Car,104067.1,1,3,2,5,40,158,Multiple,5,1,High,Married,1
+20068,91,48,66,142381,Neck Injury,0,,4,Rear-end,2022,SUV,69257.82,2,4,1,4,59,116,Neck,22,0,High,Widowed,1
+20069,191,72,22,40498,Neck Injury,1,3,2,Side-impact,2016,Van,27735.34,4,6,20,2,130,31,Neck,,0,High,Widowed,0
+20070,10,41,10,12813,Whiplash,1,2,0,Front-end,2018,Van,9429.42,3,4,2,0,105,27,Back,4,0,High,Widowed,0
+20071,24,64,89,48395,Fracture,1,,5,Side-impact,2014,SUV,23333.64,1,4,2,5,28,144,Multiple,8,0,Medium,Widowed,1
+20072,205,42,17,35567,Multiple Injuries,1,,0,Rear-end,2021,SUV,38439.23,3,15,8,0,43,76,Neck,4,0,Low,Divorced,0
+20073,137,27,27,29670,Neck Injury,0,2,1,Rear-end,2010,SUV,34366.26,5,2,12,1,158,62,Back,,0,Low,Single,0
+20074,218,48,23,10095,Neck Injury,1,3,0,Side-impact,2011,SUV,11543.78,2,6,6,0,68,85,Neck,4,0,Low,Married,0
+20075,209,57,15,5116,Fracture,0,3,2,Side-impact,2019,2-door Car,3120.05,6,11,7,2,66,52,Multiple,4,0,Medium,Single,0
+20076,145,50,26,34267,Multiple Injuries,1,2,0,Front-end,2011,4-door Car,33629.72,4,6,0,0,121,23,Neck,5,0,Medium,Divorced,0
+20077,50,71,25,45871,Neck Injury,1,3,0,Front-end,2010,Van,49857.13,2,13,14,0,39,52,Arm,6,0,High,Widowed,0
+20078,198,59,7,19750,Fracture,1,3,1,Rollover,2012,SUV,15087.62,8,7,13,1,132,71,Multiple,3,0,Medium,Single,0
+20079,26,45,20,12826,Neck Injury,1,1,1,Single-vehicle,2021,Truck,12781.77,4,9,19,1,139,36,Leg,2,0,High,Single,0
+20080,82,45,56,139502,Multiple Injuries,1,,2,Rear-end,2016,Van,51809.61,3,1,0,2,14,90,Back,21,0,High,Widowed,1
+20081,101,46,25,6038,Neck Injury,1,2,1,Rollover,2022,4-door Car,5976.03,3,3,0,1,77,78,Multiple,4,0,Medium,Widowed,0
+20082,18,24,67,50260,Back Strain,1,1,2,Side-impact,2014,SUV,35446.2,2,3,2,2,14,170,Multiple,18,0,Low,Single,1
+20083,208,26,8,33376,Fracture,0,2,1,Rollover,2018,Van,36119.41,6,4,19,1,52,23,Neck,5,0,Low,Divorced,0
+20084,121,47,22,34905,Back Strain,1,3,2,Front-end,2012,4-door Car,33253.0,8,4,13,2,158,22,Leg,4,0,High,Divorced,0
+20085,70,30,21,37099,Neck Injury,1,3,2,Single-vehicle,2019,2-door Car,24339.06,7,4,18,2,178,34,Neck,,0,Low,Single,0
+20086,203,54,9,43672,Fracture,1,3,2,Rear-end,2014,2-door Car,26996.79,7,10,9,2,107,76,Back,6,0,Medium,Widowed,0
+20087,58,39,20,10415,Neck Injury,1,3,1,Rollover,2011,4-door Car,12344.11,3,14,11,1,161,86,Back,,0,Low,Single,0
+20088,104,73,20,28402,Fracture,1,1,1,Rear-end,2014,2-door Car,32953.45,7,7,6,1,70,78,Arm,3,0,High,Widowed,0
+20089,61,55,12,4188,Neck Injury,0,3,2,Rear-end,2016,Truck,3695.29,6,2,3,2,140,32,Neck,5,0,High,Married,0
+20090,79,22,13,34046,Multiple Injuries,1,3,2,Single-vehicle,2013,Truck,32909.74,3,3,12,2,125,58,Multiple,2,0,Low,Single,0
+20091,92,41,70,141139,Multiple Injuries,0,,4,Single-vehicle,2023,Truck,108067.93,2,2,1,4,49,106,Multiple,19,0,Medium,Widowed,1
+20092,100,39,22,8183,Multiple Injuries,1,3,2,Single-vehicle,2012,Truck,7999.34,6,9,8,2,178,88,Back,,0,High,Married,0
+20093,90,27,34,9964,Back Strain,0,1,3,Single-vehicle,2021,4-door Car,5046.57,1,4,2,3,59,150,Multiple,24,0,Medium,Widowed,1
+20094,86,79,6,31124,Neck Injury,1,2,2,Side-impact,2018,SUV,33090.85,7,12,20,2,97,76,Leg,,0,High,Married,0
+20095,131,38,16,23859,Whiplash,1,3,1,Front-end,2014,2-door Car,18435.22,6,12,17,1,127,65,Leg,6,0,Medium,Divorced,0
+20096,60,30,27,36296,Whiplash,1,2,0,Rear-end,2013,Truck,24156.29,7,11,7,0,92,21,Leg,4,0,High,Widowed,0
+20097,99,28,10,149271,Whiplash,1,,5,Single-vehicle,2010,4-door Car,93510.28,3,4,2,5,22,103,Multiple,11,0,High,Single,1
+20098,50,44,29,12520,Neck Injury,1,,1,Rollover,2015,Van,13431.16,3,13,9,1,39,16,Multiple,4,0,Medium,Married,0
+20099,125,35,7,8382,Fracture,1,3,1,Rollover,2023,Van,8643.17,2,13,10,1,105,87,Leg,1,0,Low,Widowed,0
+20100,53,80,5,32290,Neck Injury,1,,1,Side-impact,2020,2-door Car,26805.37,5,14,8,1,114,53,Neck,4,0,Medium,Divorced,0
+20101,88,52,49,35779,Fracture,1,1,4,Single-vehicle,2015,Truck,21729.04,1,2,1,4,19,146,Multiple,24,1,High,Married,1
+20102,180,66,20,6365,Multiple Injuries,1,2,0,Rollover,2023,2-door Car,7321.96,2,2,17,0,159,40,Back,1,0,High,Widowed,0
+20103,66,48,17,123864,Back Strain,0,1,5,Single-vehicle,2021,2-door Car,72083.35,3,3,2,5,11,131,Neck,9,1,Medium,Divorced,1
+20104,144,21,30,5523,Fracture,1,2,1,Rear-end,2016,Van,3910.22,3,14,20,1,137,62,Back,3,0,High,Divorced,0
+20105,69,45,77,38383,Back Strain,1,,2,Side-impact,2023,Truck,26027.12,2,4,2,2,56,169,Leg,14,0,Low,Divorced,1
+20106,113,66,24,13445,Whiplash,1,1,2,Side-impact,2023,2-door Car,5651.38,0,1,2,2,12,144,Arm,20,0,Medium,Married,1
+20107,199,73,25,4699,Neck Injury,0,1,2,Front-end,2016,2-door Car,4443.69,6,11,10,2,90,53,Multiple,5,0,High,Married,0
+20108,115,53,16,4072,Back Strain,1,3,1,Side-impact,2017,SUV,4363.08,4,13,13,1,134,34,Back,1,0,Medium,Single,0
+20109,112,53,17,9787,Multiple Injuries,1,,1,Single-vehicle,2016,2-door Car,9669.79,5,15,11,1,53,83,Neck,1,0,Low,Married,0
+20110,228,76,11,20869,Neck Injury,1,,0,Rollover,2022,Truck,24567.96,2,13,15,0,92,41,Multiple,1,0,High,Divorced,0
+20111,98,50,29,33589,Back Strain,1,3,1,Rear-end,2021,SUV,35502.81,4,5,11,1,110,67,Multiple,,0,High,Widowed,0
+20112,56,39,8,25893,Back Strain,1,,2,Single-vehicle,2012,Truck,25705.66,7,7,8,2,155,77,Back,5,0,High,Single,0
+20113,220,72,3,44792,Multiple Injuries,0,,0,Rollover,2020,Truck,49518.76,3,3,4,0,32,42,Neck,2,0,Low,Widowed,0
+20114,68,66,45,145440,Neck Injury,1,,5,Front-end,2018,SUV,102256.52,1,1,0,5,43,68,Arm,8,0,Low,Divorced,1
+20115,123,54,8,46694,Whiplash,1,1,2,Side-impact,2020,2-door Car,55799.56,7,14,1,2,53,66,Arm,4,0,Medium,Divorced,0
+20116,225,80,4,35613,Neck Injury,1,,2,Rear-end,2012,4-door Car,40332.88,5,6,1,2,49,50,Multiple,4,0,Low,Widowed,0
+20117,82,28,19,16759,Back Strain,1,3,2,Rear-end,2016,SUV,13391.08,8,13,4,2,50,79,Multiple,2,0,High,Widowed,0
+20118,89,19,21,18912,Back Strain,1,1,1,Rear-end,2022,2-door Car,17622.63,5,8,5,1,179,63,Leg,,0,Low,Widowed,0
+20119,168,27,24,26534,Multiple Injuries,1,,0,Single-vehicle,2018,Truck,30932.7,5,7,8,0,56,31,Neck,,0,Low,Single,0
+20120,29,56,20,22261,Neck Injury,1,,1,Front-end,2012,SUV,18536.28,2,13,17,1,92,88,Arm,5,0,Low,Single,0
+20121,36,46,48,131938,Fracture,1,1,4,Front-end,2010,Van,101870.8,3,5,2,4,22,147,Arm,4,0,Medium,Widowed,1
+20122,214,70,28,43666,Fracture,1,,1,Single-vehicle,2021,4-door Car,42003.49,7,5,15,1,110,37,Leg,2,0,Medium,Divorced,0
+20123,106,41,4,37952,Fracture,0,1,2,Rollover,2023,4-door Car,40250.78,2,13,14,2,83,71,Leg,6,0,Low,Divorced,0
+20124,189,45,26,25706,Multiple Injuries,0,2,2,Single-vehicle,2022,2-door Car,21605.46,6,15,13,2,169,19,Neck,2,0,Low,Divorced,0
+20125,79,22,82,109757,Back Strain,1,1,5,Rollover,2019,SUV,38741.18,0,3,0,5,42,162,Arm,18,0,Medium,Married,1
+20126,12,48,4,20361,Fracture,1,1,2,Front-end,2021,2-door Car,13947.39,4,7,14,2,82,81,Leg,3,0,Low,Single,0
+20127,44,61,23,48084,Fracture,1,,3,Rollover,2012,2-door Car,27694.23,2,5,1,3,39,89,Multiple,13,0,Low,Widowed,1
+20128,105,18,23,15076,Fracture,1,1,2,Single-vehicle,2020,SUV,9966.01,8,10,5,2,123,56,Multiple,,0,Medium,Widowed,0
+20129,95,40,28,31006,Back Strain,1,3,1,Single-vehicle,2021,Truck,35694.4,6,3,4,1,110,30,Arm,,0,High,Married,0
+20130,114,29,16,42648,Fracture,1,1,2,Side-impact,2010,4-door Car,29858.69,4,4,5,2,110,72,Arm,6,0,High,Widowed,0
+20131,131,44,23,30088,Fracture,1,,0,Single-vehicle,2019,Van,32420.68,3,6,1,0,100,43,Neck,1,0,High,Single,0
+20132,145,70,12,36523,Whiplash,1,,2,Rollover,2015,2-door Car,31585.82,3,8,3,2,93,53,Back,,0,Low,Divorced,0
+20133,162,58,14,11877,Neck Injury,1,1,0,Single-vehicle,2019,2-door Car,11188.66,6,6,19,0,167,36,Back,5,0,Medium,Single,0
+20134,227,59,5,46968,Fracture,1,,2,Rear-end,2016,2-door Car,37257.74,3,14,12,2,155,33,Arm,2,0,High,Divorced,0
+20135,230,41,15,32984,Neck Injury,1,,2,Front-end,2017,SUV,21633.71,5,12,11,2,46,83,Leg,3,0,High,Married,0
+20136,130,68,11,45731,Back Strain,1,,2,Front-end,2021,4-door Car,48947.44,5,2,3,2,70,71,Leg,3,0,Low,Divorced,0
+20137,101,60,29,43527,Multiple Injuries,0,2,2,Side-impact,2012,Van,44382.95,3,8,20,2,53,27,Arm,,0,Low,Single,0
+20138,215,25,28,28676,Back Strain,1,1,1,Side-impact,2023,2-door Car,18742.59,8,3,3,1,110,62,Multiple,1,0,High,Single,0
+20139,48,46,12,48345,Fracture,1,2,2,Front-end,2015,4-door Car,48922.22,8,5,2,2,55,32,Back,4,0,Medium,Single,0
+20140,77,58,87,79690,Back Strain,1,,4,Rollover,2011,Van,32092.98,1,4,1,4,51,43,Neck,8,0,High,Single,1
+20141,87,26,13,38249,Fracture,1,1,1,Single-vehicle,2010,SUV,44853.52,8,3,0,1,180,23,Multiple,,0,Medium,Widowed,0
+20142,27,58,18,36235,Whiplash,1,,1,Front-end,2020,Truck,23459.01,3,14,4,1,167,56,Back,5,0,Low,Married,0
+20143,56,27,68,19425,Neck Injury,0,,2,Side-impact,2023,SUV,5950.51,1,1,0,2,41,118,Back,17,0,High,Divorced,1
+20144,36,67,29,2923,Back Strain,1,3,0,Front-end,2019,4-door Car,2214.96,6,12,2,0,157,73,Leg,,0,Low,Single,0
+20145,66,20,15,8221,Neck Injury,0,1,4,Front-end,2016,2-door Car,4040.54,1,2,0,4,45,137,Multiple,8,0,Medium,Single,1
+20146,236,21,6,15626,Multiple Injuries,1,2,0,Front-end,2014,Van,17597.92,8,6,9,0,113,26,Back,,0,Medium,Divorced,0
+20147,132,67,25,13807,Whiplash,1,1,0,Rollover,2015,SUV,8337.04,5,2,7,0,168,59,Neck,5,0,Low,Married,0
+20148,21,80,5,47638,Fracture,1,,0,Rear-end,2023,Van,54229.79,6,8,11,0,147,25,Multiple,4,0,Low,Widowed,0
+20149,39,33,10,18104,Multiple Injuries,1,2,2,Rear-end,2022,4-door Car,19898.83,4,7,14,2,99,44,Neck,,0,Low,Widowed,0
+20150,110,25,18,24480,Neck Injury,1,,1,Side-impact,2013,2-door Car,21493.63,8,3,2,1,70,53,Back,5,0,Medium,Widowed,0
+20151,179,37,9,12394,Back Strain,0,2,2,Side-impact,2022,4-door Car,12999.41,3,3,14,2,56,32,Arm,,0,Medium,Single,0
+20152,72,76,27,5914,Fracture,0,,2,Rollover,2019,Truck,5121.87,3,3,10,2,61,20,Neck,,0,Medium,Widowed,0
+20153,28,31,45,78362,Fracture,0,,2,Side-impact,2014,Truck,47569.91,1,3,1,2,36,170,Back,16,0,High,Married,1
+20154,211,52,26,2279,Back Strain,1,2,1,Rear-end,2019,SUV,2111.97,5,7,18,1,158,56,Neck,1,0,Medium,Divorced,0
+20155,65,80,6,7562,Back Strain,1,,2,Side-impact,2012,Van,8240.85,7,2,7,2,177,64,Leg,6,1,High,Divorced,0
+20156,13,63,23,24047,Back Strain,1,3,0,Rear-end,2019,Van,26500.23,8,9,17,0,109,37,Arm,,0,Low,Divorced,0
+20157,57,69,5,23331,Fracture,1,2,0,Single-vehicle,2020,2-door Car,14305.35,6,13,4,0,58,82,Leg,,0,Medium,Divorced,0
+20158,21,66,65,132716,Multiple Injuries,1,,4,Rollover,2010,Van,54628.38,1,4,1,4,56,105,Neck,5,0,Low,Divorced,1
+20159,162,32,21,38063,Whiplash,0,2,2,Front-end,2021,SUV,24614.73,4,7,5,2,52,57,Neck,2,0,High,Single,0
+20160,57,66,63,48604,Back Strain,1,1,5,Rollover,2013,2-door Car,23116.82,3,1,1,5,60,177,Neck,21,0,Medium,Single,1
+20161,32,22,11,12148,Back Strain,1,,0,Rear-end,2016,2-door Car,11276.11,2,7,19,0,153,18,Leg,5,0,Low,Married,0
+20162,147,64,30,48839,Neck Injury,1,2,0,Single-vehicle,2011,Truck,32114.06,5,11,17,0,155,34,Back,,0,Low,Single,0
+20163,82,38,20,129143,Neck Injury,1,1,5,Side-impact,2016,Truck,69152.49,2,1,2,5,44,129,Neck,6,0,Medium,Widowed,1
+20164,63,71,9,37978,Multiple Injuries,0,3,0,Rollover,2023,Van,24739.8,4,14,17,0,135,90,Arm,,0,High,Married,0
+20165,26,43,29,47812,Back Strain,0,3,2,Side-impact,2022,2-door Car,48123.78,6,4,3,2,144,37,Arm,1,1,Low,Widowed,0
+20166,106,60,28,72603,Multiple Injuries,0,,2,Single-vehicle,2010,Van,35869.48,3,5,1,2,27,163,Arm,15,1,Low,Widowed,1
+20167,73,57,84,31267,Back Strain,1,,4,Front-end,2010,Truck,22941.77,2,4,1,4,34,154,Back,19,0,High,Widowed,1
+20168,114,41,40,17921,Fracture,1,1,4,Front-end,2021,SUV,5557.6,2,3,1,4,41,55,Arm,8,0,High,Single,1
+20169,28,46,72,140397,Back Strain,1,,3,Rear-end,2023,4-door Car,46725.31,3,2,2,3,46,37,Neck,6,0,Medium,Single,1
+20170,186,30,9,25140,Neck Injury,1,3,0,Side-impact,2015,SUV,25358.83,3,7,15,0,144,37,Neck,3,0,Medium,Single,0
+20171,47,72,19,15045,Whiplash,1,3,0,Side-impact,2022,SUV,11456.02,5,10,0,0,32,75,Multiple,5,0,Medium,Divorced,0
+20172,102,72,12,31080,Multiple Injuries,1,3,2,Single-vehicle,2018,SUV,34019.75,5,11,3,2,31,80,Leg,6,0,High,Single,0
+20173,92,35,21,22308,Multiple Injuries,1,,2,Rollover,2022,SUV,26129.64,7,6,6,2,68,81,Back,,0,High,Single,0
+20174,81,34,30,28431,Neck Injury,1,3,2,Single-vehicle,2020,SUV,34027.71,8,5,10,2,86,83,Back,3,0,High,Married,0
+20175,126,26,24,17951,Neck Injury,1,1,2,Front-end,2015,Van,20459.74,7,3,7,2,120,43,Leg,2,0,Medium,Single,0
+20176,227,58,19,39031,Back Strain,1,,0,Front-end,2012,Truck,35139.08,8,12,12,0,165,53,Multiple,6,0,Medium,Married,0
+20177,189,29,25,6296,Whiplash,1,1,1,Side-impact,2022,Van,6174.48,2,9,8,1,83,36,Arm,1,0,High,Widowed,0
+20178,128,42,1,3472,Fracture,1,1,1,Single-vehicle,2011,Van,3659.87,6,5,0,1,31,46,Leg,2,0,Low,Single,0
+20179,82,78,10,30879,Fracture,1,2,1,Rear-end,2022,4-door Car,34979.25,3,7,15,1,121,39,Back,,0,High,Married,0
+20180,3,57,74,49298,Whiplash,0,,5,Rear-end,2023,2-door Car,36395.34,2,5,2,5,13,42,Arm,22,0,Medium,Widowed,1
+20181,33,50,29,58869,Multiple Injuries,1,,4,Single-vehicle,2011,2-door Car,30048.84,0,5,1,4,49,65,Leg,14,1,Low,Single,1
+20182,161,30,25,18235,Whiplash,1,2,2,Rear-end,2010,2-door Car,15424.14,3,2,17,2,157,41,Multiple,3,0,High,Widowed,0
+20183,12,69,75,24673,Whiplash,1,,4,Front-end,2023,SUV,15350.76,3,3,1,4,39,42,Leg,4,1,Medium,Single,1
+20184,98,22,11,41279,Whiplash,1,,4,Rollover,2012,Truck,19762.89,3,5,1,4,56,53,Arm,12,1,Medium,Widowed,1
+20185,128,69,14,43522,Fracture,1,,0,Side-impact,2020,Van,44292.42,2,15,5,0,56,68,Arm,3,0,Medium,Single,0
+20186,231,71,24,9562,Neck Injury,1,2,1,Single-vehicle,2013,Van,6000.95,4,12,10,1,33,82,Multiple,4,0,Low,Widowed,0
+20187,69,48,12,44496,Back Strain,1,3,2,Front-end,2015,SUV,28154.38,7,4,16,2,150,78,Neck,,0,High,Married,0
+20188,102,43,27,16400,Whiplash,0,3,1,Single-vehicle,2016,Van,10706.12,5,9,10,1,60,78,Neck,,0,Low,Divorced,0
+20189,149,31,21,45005,Back Strain,1,1,0,Rear-end,2020,SUV,49802.1,4,10,19,0,151,61,Leg,,0,High,Divorced,0
+20190,101,62,4,4000,Fracture,1,3,2,Side-impact,2013,SUV,4131.74,2,6,19,2,80,39,Neck,,0,Medium,Single,0
+20191,220,61,19,9075,Multiple Injuries,1,3,2,Side-impact,2017,Van,10651.46,3,9,0,2,165,21,Back,3,0,High,Married,0
+20192,85,58,87,89369,Fracture,0,1,5,Single-vehicle,2012,Van,70579.2,1,3,1,5,31,105,Leg,15,1,High,Divorced,1
+20193,147,58,7,14165,Neck Injury,1,3,1,Single-vehicle,2011,Truck,16328.21,3,13,20,1,75,79,Multiple,5,0,High,Widowed,0
+20194,234,71,18,19738,Neck Injury,1,1,2,Side-impact,2014,2-door Car,13103.71,5,4,1,2,44,40,Leg,6,0,Low,Single,0
+20195,121,24,20,45271,Multiple Injuries,1,3,2,Rear-end,2015,2-door Car,42408.17,3,10,9,2,42,63,Leg,6,1,Low,Widowed,0
+20196,239,58,23,47500,Back Strain,1,3,2,Single-vehicle,2012,2-door Car,45696.53,8,13,6,2,105,72,Arm,,0,Low,Widowed,0
+20197,73,26,6,39272,Neck Injury,1,,1,Rollover,2020,Van,40285.75,3,2,4,1,112,21,Multiple,5,0,Medium,Single,0
+20198,87,51,8,13050,Multiple Injuries,1,1,1,Single-vehicle,2013,Truck,12082.32,5,3,11,1,86,42,Multiple,2,0,High,Single,0
+20199,45,48,40,68917,Neck Injury,1,1,5,Single-vehicle,2023,Van,52236.76,0,4,1,5,44,102,Arm,1,1,Medium,Single,1
+20200,172,30,11,34678,Fracture,0,,2,Rear-end,2021,4-door Car,31901.11,7,3,6,2,84,69,Neck,1,0,Medium,Divorced,0
+20201,10,23,32,71036,Whiplash,0,,4,Single-vehicle,2018,2-door Car,35789.1,3,4,1,4,30,34,Multiple,13,0,Low,Single,1
+20202,134,24,10,45949,Multiple Injuries,1,,1,Front-end,2022,4-door Car,38084.74,8,12,0,1,151,35,Leg,1,0,High,Divorced,0
+20203,8,53,28,37377,Multiple Injuries,0,,2,Side-impact,2016,4-door Car,35806.9,6,10,2,2,108,41,Back,5,0,Low,Divorced,0
+20204,24,62,82,19257,Back Strain,1,1,2,Side-impact,2015,2-door Car,8575.65,0,3,0,2,22,178,Leg,16,1,High,Single,1
+20205,87,49,15,22518,Fracture,1,3,0,Front-end,2013,SUV,21151.86,4,14,10,0,139,36,Back,,0,High,Divorced,0
+20206,124,46,12,21019,Whiplash,1,,2,Single-vehicle,2011,2-door Car,20261.82,8,6,4,2,167,40,Multiple,5,0,High,Widowed,0
+20207,60,76,2,37149,Multiple Injuries,1,3,1,Rear-end,2018,Truck,36864.62,3,7,12,1,87,90,Leg,2,0,High,Single,0
+20208,223,79,26,41241,Whiplash,1,1,1,Front-end,2013,SUV,28684.5,6,11,4,1,153,60,Back,,0,Low,Married,0
+20209,208,41,13,31780,Fracture,1,1,2,Front-end,2020,Van,25247.39,7,10,20,2,100,48,Neck,4,0,High,Divorced,0
+20210,238,32,17,27597,Back Strain,1,2,1,Side-impact,2013,4-door Car,31248.17,2,10,4,1,142,36,Leg,4,0,High,Single,0
+20211,112,69,11,48202,Back Strain,0,2,0,Single-vehicle,2012,2-door Car,46007.58,7,15,13,0,35,46,Multiple,,0,Low,Single,0
+20212,119,31,76,111287,Multiple Injuries,0,,4,Side-impact,2016,Van,86094.62,1,4,2,4,40,153,Back,6,0,High,Divorced,1
+20213,88,41,68,23046,Fracture,0,1,3,Single-vehicle,2012,Van,8164.85,1,5,2,3,53,137,Neck,5,0,High,Single,1
+20214,85,28,87,146370,Multiple Injuries,1,1,5,Rear-end,2022,Truck,71017.07,0,5,1,5,24,153,Back,13,0,Medium,Widowed,1
+20215,238,72,3,19564,Back Strain,1,2,0,Front-end,2020,Truck,11802.6,7,14,0,0,177,81,Leg,,0,Low,Married,0
+20216,155,34,9,36134,Neck Injury,1,2,2,Front-end,2017,Van,30297.36,3,8,17,2,172,76,Leg,,0,High,Widowed,0
+20217,224,73,22,8804,Whiplash,1,3,0,Side-impact,2010,Truck,5812.11,6,8,10,0,170,21,Multiple,,1,Medium,Single,0
+20218,29,43,20,14897,Multiple Injuries,1,1,4,Front-end,2020,4-door Car,9769.5,0,2,2,4,41,142,Neck,1,0,High,Married,1
+20219,178,20,12,16679,Whiplash,1,1,1,Single-vehicle,2011,SUV,17809.9,4,12,12,1,133,90,Multiple,,0,High,Divorced,0
+20220,214,35,8,40738,Multiple Injuries,1,2,2,Front-end,2011,Van,24556.49,3,8,16,2,57,86,Multiple,,0,Medium,Widowed,0
+20221,150,48,25,16943,Back Strain,1,2,2,Front-end,2013,Truck,14849.39,6,15,0,2,153,29,Leg,3,0,High,Single,0
+20222,73,33,10,7095,Back Strain,1,2,0,Rollover,2021,4-door Car,6617.73,3,9,10,0,120,42,Back,2,0,High,Married,0
+20223,58,32,7,17364,Neck Injury,1,1,0,Rollover,2019,Van,20005.29,7,12,15,0,31,84,Leg,6,0,Medium,Married,0
+20224,240,50,9,27075,Whiplash,1,1,2,Single-vehicle,2017,Truck,29229.14,5,10,1,2,158,59,Leg,5,0,High,Single,0
+20225,27,44,84,31410,Back Strain,0,1,3,Rollover,2016,SUV,18038.19,1,3,1,3,49,117,Leg,12,0,Medium,Divorced,1
+20226,152,26,19,45958,Whiplash,1,,1,Side-impact,2022,Truck,49747.35,6,8,12,1,80,33,Arm,5,0,Low,Divorced,0
+20227,82,34,18,38213,Multiple Injuries,0,,0,Front-end,2018,SUV,24304.3,8,6,15,0,54,72,Neck,2,0,Medium,Single,0
+20228,179,79,20,14038,Multiple Injuries,1,3,0,Front-end,2016,Truck,16671.86,4,7,10,0,160,77,Back,3,0,Low,Divorced,0
+20229,162,54,13,5675,Multiple Injuries,0,2,1,Single-vehicle,2015,Truck,5628.51,7,6,19,1,131,49,Arm,6,0,Low,Married,0
+20230,38,64,8,44386,Whiplash,1,3,0,Rear-end,2018,SUV,32239.46,5,3,3,0,46,75,Multiple,,0,Low,Single,0
+20231,232,42,10,16031,Fracture,1,,2,Rollover,2023,Van,10834.5,6,15,5,2,37,19,Leg,6,0,High,Widowed,0
+20232,90,54,32,124680,Back Strain,1,1,4,Front-end,2014,2-door Car,94066.27,3,5,0,4,15,143,Neck,10,0,High,Married,1
+20233,126,52,1,46073,Fracture,1,2,1,Rollover,2018,4-door Car,27896.26,5,14,9,1,89,15,Back,1,0,High,Widowed,0
+20234,62,34,3,28671,Neck Injury,1,3,2,Rear-end,2012,Truck,28980.19,4,12,17,2,98,67,Multiple,,0,Medium,Divorced,0
+20235,131,30,11,2271,Neck Injury,0,1,0,Rollover,2013,SUV,2687.5,4,6,4,0,142,16,Arm,1,0,Medium,Widowed,0
+20236,14,39,3,10574,Fracture,0,1,2,Rollover,2013,4-door Car,9327.2,3,15,8,2,127,16,Neck,,0,Low,Widowed,0
+20237,30,51,22,14660,Whiplash,1,2,1,Side-impact,2015,2-door Car,10191.15,7,2,17,1,163,30,Back,5,0,High,Widowed,0
+20238,48,68,9,39318,Multiple Injuries,0,1,0,Front-end,2011,2-door Car,37298.87,7,9,19,0,69,62,Neck,1,0,Medium,Married,0
+20239,208,24,5,32971,Fracture,1,3,1,Rollover,2010,Van,35717.99,5,13,6,1,35,63,Leg,1,0,High,Widowed,0
+20240,24,54,54,89850,Multiple Injuries,1,1,3,Rollover,2022,4-door Car,30049.28,1,4,1,3,26,168,Neck,12,0,High,Divorced,1
+20241,67,38,24,5151,Multiple Injuries,1,2,0,Rear-end,2011,2-door Car,4710.29,5,14,17,0,69,51,Back,5,0,Low,Single,0
+20242,63,32,22,13340,Fracture,0,1,5,Rear-end,2013,Truck,7509.23,2,1,1,5,24,48,Neck,1,1,Medium,Widowed,1
+20243,209,63,2,41431,Multiple Injuries,1,,0,Side-impact,2013,Van,45602.02,2,5,16,0,54,27,Back,4,0,High,Widowed,0
+20244,202,58,19,24459,Neck Injury,1,2,0,Front-end,2017,Van,17123.39,3,10,12,0,159,58,Leg,4,1,Medium,Widowed,0
+20245,116,70,24,22197,Multiple Injuries,1,1,1,Rear-end,2014,Van,23516.06,7,6,11,1,145,72,Back,,0,Medium,Single,0
+20246,62,31,28,21637,Back Strain,0,3,1,Front-end,2012,SUV,24914.3,6,10,18,1,176,34,Multiple,,0,Low,Married,0
+20247,82,23,19,27201,Whiplash,1,,0,Single-vehicle,2014,Truck,28129.87,8,9,5,0,154,88,Neck,,0,Low,Divorced,0
+20248,215,45,14,8899,Back Strain,1,,2,Front-end,2019,Van,9875.1,2,12,20,2,127,21,Back,,0,Low,Single,0
+20249,106,80,15,40002,Neck Injury,1,,1,Rear-end,2016,Truck,30956.34,5,4,4,1,116,25,Multiple,5,0,Medium,Married,0
+20250,129,53,7,32972,Whiplash,1,3,2,Rear-end,2019,Truck,39508.61,6,5,7,2,48,49,Arm,2,0,Medium,Divorced,0
+20251,45,58,13,84906,Whiplash,0,1,5,Rear-end,2023,2-door Car,51927.75,3,1,0,5,22,125,Back,5,0,High,Married,1
+20252,215,36,1,23496,Multiple Injuries,1,,1,Side-impact,2017,2-door Car,20740.25,4,5,17,1,84,41,Arm,6,0,High,Single,0
+20253,21,36,7,46647,Fracture,1,,2,Side-impact,2020,Truck,54441.99,2,8,8,2,122,28,Multiple,,0,High,Single,0
+20254,130,73,20,35836,Whiplash,0,,1,Front-end,2012,SUV,33557.28,7,2,1,1,93,82,Leg,3,0,High,Divorced,0
+20255,65,37,17,72549,Multiple Injuries,1,,4,Side-impact,2020,Truck,29947.6,2,4,2,4,18,52,Back,24,0,High,Married,1
+20256,85,76,20,22580,Back Strain,1,,2,Single-vehicle,2016,4-door Car,15425.43,6,12,6,2,65,54,Leg,4,0,Low,Single,0
+20257,108,29,13,88542,Multiple Injuries,1,1,5,Front-end,2019,Van,39992.12,2,2,0,5,16,63,Multiple,6,0,High,Married,1
+20258,65,61,1,24544,Back Strain,0,1,2,Side-impact,2012,2-door Car,27186.97,5,13,20,2,125,38,Arm,3,0,Low,Divorced,0
+20259,62,65,22,14292,Fracture,1,,1,Front-end,2021,Truck,16011.0,5,13,10,1,147,46,Multiple,6,0,High,Single,0
+20260,121,47,27,3779,Fracture,1,,2,Front-end,2017,SUV,3164.41,7,2,17,2,129,81,Arm,,0,Low,Widowed,0
+20261,19,62,17,10321,Fracture,1,1,2,Single-vehicle,2012,4-door Car,9292.97,3,14,18,2,169,32,Arm,2,0,Low,Divorced,0
+20262,172,76,23,11747,Fracture,1,,0,Single-vehicle,2012,Truck,12025.83,7,7,2,0,164,64,Neck,4,0,Low,Divorced,0
+20263,174,73,5,11624,Whiplash,1,,2,Single-vehicle,2013,SUV,7332.26,4,6,14,2,103,38,Neck,,0,Medium,Widowed,0
+20264,145,69,1,40844,Multiple Injuries,1,,2,Side-impact,2020,2-door Car,40667.65,5,8,14,2,50,15,Back,4,0,Low,Single,0
+20265,15,27,28,3125,Multiple Injuries,1,2,1,Single-vehicle,2021,Van,3600.72,2,3,13,1,75,35,Back,4,0,Medium,Divorced,0
+20266,29,67,10,22156,Multiple Injuries,1,1,1,Side-impact,2016,4-door Car,24504.22,2,6,15,1,64,30,Multiple,2,0,Low,Single,0
+20267,167,51,3,32697,Multiple Injuries,1,3,1,Rollover,2019,Van,27996.22,8,7,8,1,164,88,Arm,2,0,Medium,Married,0
+20268,65,63,10,13684,Back Strain,0,,2,Rear-end,2022,4-door Car,14751.89,7,15,6,2,136,67,Leg,,0,Medium,Single,0
+20269,135,53,11,1401,Whiplash,0,2,2,Side-impact,2017,Truck,1318.84,2,15,5,2,79,57,Back,5,0,High,Widowed,0
+20270,143,75,11,31308,Neck Injury,1,3,0,Rear-end,2015,4-door Car,34472.09,4,11,10,0,172,83,Leg,,0,Low,Divorced,0
+20271,166,52,27,11876,Fracture,1,3,0,Front-end,2015,4-door Car,13286.35,8,6,10,0,38,49,Multiple,3,0,Medium,Married,0
+20272,101,22,35,29275,Whiplash,0,,5,Single-vehicle,2012,4-door Car,22028.79,1,2,1,5,40,164,Back,10,0,High,Single,1
+20273,188,73,17,8591,Neck Injury,0,3,2,Side-impact,2019,SUV,9648.77,4,9,1,2,56,81,Back,5,0,Low,Divorced,0
+20274,87,67,15,44982,Neck Injury,0,,1,Single-vehicle,2012,4-door Car,30078.39,6,10,16,1,56,41,Back,4,0,Low,Divorced,0
+20275,92,52,15,4324,Fracture,0,3,0,Single-vehicle,2021,SUV,2869.22,2,3,13,0,130,37,Leg,4,0,Medium,Married,0
+20276,177,69,18,6147,Fracture,1,2,2,Side-impact,2017,4-door Car,4174.29,8,14,14,2,54,73,Back,5,0,High,Divorced,0
+20277,106,29,23,44593,Multiple Injuries,1,2,1,Single-vehicle,2015,4-door Car,39799.43,2,9,3,1,119,76,Multiple,1,0,Low,Widowed,0
+20278,209,24,11,37447,Neck Injury,1,3,1,Side-impact,2011,Van,31473.82,5,5,19,1,92,85,Arm,,0,Medium,Divorced,0
+20279,66,29,22,44883,Whiplash,0,3,1,Single-vehicle,2016,2-door Car,30008.49,6,9,10,1,172,27,Multiple,1,0,Medium,Divorced,0
+20280,175,21,3,15261,Neck Injury,1,3,0,Front-end,2013,Van,16088.86,7,4,14,0,166,52,Leg,4,0,Medium,Divorced,0
+20281,155,18,20,34451,Back Strain,1,,1,Rollover,2010,Van,21960.66,6,2,0,1,173,60,Arm,,0,High,Divorced,0
+20282,109,42,14,36724,Whiplash,1,,0,Rear-end,2012,2-door Car,26181.87,5,15,11,0,136,34,Back,6,0,High,Widowed,0
+20283,40,23,5,43090,Back Strain,1,3,2,Rollover,2013,Van,49906.26,6,4,14,2,160,69,Neck,3,0,High,Widowed,0
+20284,66,63,17,18645,Multiple Injuries,1,2,0,Front-end,2021,Truck,22130.5,6,9,11,0,58,89,Multiple,5,0,Low,Single,0
+20285,81,67,19,146347,Neck Injury,1,1,2,Front-end,2016,SUV,110022.6,0,4,1,2,42,150,Back,19,0,Low,Divorced,1
+20286,150,34,2,42241,Neck Injury,1,,0,Front-end,2023,4-door Car,41978.76,4,14,19,0,36,51,Multiple,1,0,Medium,Divorced,0
+20287,9,65,4,40572,Neck Injury,0,1,2,Rear-end,2010,4-door Car,35216.17,8,4,8,2,90,77,Multiple,,0,Low,Widowed,0
+20288,111,67,13,16594,Neck Injury,1,1,0,Rollover,2017,Van,15708.78,8,7,1,0,97,29,Back,,0,Medium,Widowed,0
+20289,43,51,28,29490,Neck Injury,0,2,1,Front-end,2020,SUV,29699.26,6,12,1,1,54,83,Leg,6,0,Low,Divorced,0
+20290,106,47,25,45255,Whiplash,1,3,0,Rollover,2011,2-door Car,41271.27,7,13,5,0,110,85,Multiple,,0,Low,Widowed,0
+20291,191,36,9,13653,Multiple Injuries,0,1,2,Side-impact,2016,2-door Car,13570.58,8,5,19,2,61,30,Back,,0,Medium,Divorced,0
+20292,25,58,15,19113,Neck Injury,1,3,1,Side-impact,2023,Truck,14418.88,8,3,8,1,45,63,Neck,,0,Medium,Married,0
+20293,51,59,16,8106,Fracture,0,1,2,Rear-end,2014,Truck,7992.54,5,13,8,2,56,19,Back,,0,High,Single,0
+20294,176,42,9,10935,Multiple Injuries,1,3,0,Side-impact,2011,2-door Car,9942.43,8,9,15,0,141,66,Arm,6,0,High,Widowed,0
+20295,69,42,52,84384,Whiplash,0,,4,Rollover,2018,4-door Car,47872.15,2,1,1,4,58,104,Leg,21,0,High,Widowed,1
+20296,167,62,12,32883,Fracture,0,3,0,Single-vehicle,2014,Truck,22490.85,3,2,18,0,91,77,Neck,6,0,Low,Divorced,0
+20297,101,66,15,111301,Multiple Injuries,0,1,3,Rear-end,2017,4-door Car,74630.19,1,1,0,3,57,66,Back,16,0,Low,Married,1
+20298,237,37,27,7376,Fracture,1,,2,Front-end,2015,2-door Car,4708.65,8,3,3,2,157,43,Multiple,,0,High,Married,0
+20299,209,31,25,3987,Multiple Injuries,1,1,1,Rollover,2011,4-door Car,2730.07,5,4,11,1,171,36,Neck,4,0,Medium,Single,0
+20300,23,25,85,79378,Multiple Injuries,0,1,3,Side-impact,2010,Truck,31995.69,2,5,1,3,36,91,Multiple,6,0,Low,Divorced,1
+20301,7,53,8,13576,Back Strain,0,1,2,Rear-end,2010,4-door Car,11093.5,8,10,16,2,86,74,Arm,5,0,Medium,Married,0
+20302,119,22,16,100471,Whiplash,0,1,4,Rollover,2022,Van,46934.76,3,1,0,4,57,43,Neck,18,0,Low,Married,1
+20303,157,55,11,28463,Fracture,0,2,0,Single-vehicle,2011,Truck,30380.98,4,5,3,0,90,67,Neck,3,0,Medium,Married,0
+20304,79,49,32,106536,Back Strain,0,1,3,Rear-end,2014,Truck,65627.3,2,2,1,3,18,38,Arm,23,0,Medium,Married,1
+20305,62,74,10,40559,Multiple Injuries,0,3,0,Rollover,2013,Truck,38404.22,6,15,7,0,52,67,Leg,3,0,Low,Widowed,0
+20306,69,33,11,29458,Fracture,1,3,0,Rollover,2018,2-door Car,33825.23,2,8,1,0,40,75,Arm,4,0,Medium,Married,0
+20307,97,20,62,62149,Multiple Injuries,0,1,3,Single-vehicle,2023,2-door Car,38769.8,0,1,1,3,52,108,Arm,6,0,Medium,Married,1
+20308,109,29,26,25275,Multiple Injuries,1,1,2,Single-vehicle,2019,4-door Car,16237.14,7,7,16,2,38,52,Neck,2,0,High,Divorced,0
+20309,20,50,30,45214,Back Strain,1,,1,Side-impact,2021,SUV,37046.3,6,2,11,1,123,37,Back,5,0,High,Single,0
+20310,194,78,25,39018,Multiple Injuries,1,3,0,Single-vehicle,2017,2-door Car,30913.11,4,10,13,0,100,21,Arm,,0,High,Divorced,0
+20311,100,69,22,46431,Whiplash,1,1,0,Side-impact,2014,Truck,52705.77,5,3,2,0,130,37,Back,,0,Low,Single,0
+20312,180,52,30,9652,Neck Injury,1,3,2,Rollover,2020,Van,5915.61,3,3,0,2,89,81,Multiple,3,0,High,Widowed,0
+20313,151,26,29,21086,Multiple Injuries,0,,1,Front-end,2012,4-door Car,17356.76,4,14,1,1,67,60,Back,1,0,High,Married,0
+20314,15,22,50,38154,Multiple Injuries,0,1,3,Front-end,2012,2-door Car,15359.95,0,3,1,3,19,125,Neck,15,0,Medium,Widowed,1
+20315,123,77,11,11227,Neck Injury,0,3,1,Rear-end,2017,Truck,11096.16,4,9,9,1,176,33,Neck,5,0,Low,Single,0
+20316,108,57,27,15441,Fracture,1,,0,Rear-end,2023,Van,14898.88,3,11,16,0,86,50,Arm,,0,Low,Widowed,0
+20317,160,50,2,44697,Back Strain,1,,1,Rollover,2011,Truck,36731.01,4,2,9,1,118,59,Arm,3,0,Medium,Married,0
+20318,235,45,24,28144,Whiplash,0,1,0,Rollover,2011,SUV,20395.12,5,15,16,0,115,23,Arm,4,0,Low,Widowed,0
+20319,199,76,5,14058,Whiplash,0,3,1,Side-impact,2022,SUV,8791.03,8,6,18,1,107,78,Leg,3,0,High,Widowed,0
+20320,86,38,63,52021,Neck Injury,0,,2,Rollover,2016,2-door Car,18710.77,2,4,0,2,48,122,Leg,19,0,High,Single,1
+20321,47,55,2,10577,Multiple Injuries,1,1,1,Side-impact,2011,4-door Car,7382.59,4,7,13,1,121,21,Neck,4,0,High,Married,0
+20322,229,38,27,45890,Fracture,1,,2,Rollover,2015,SUV,46486.94,2,10,18,2,120,33,Back,,0,Low,Married,0
+20323,29,32,81,142796,Back Strain,1,,5,Rollover,2015,Van,75716.96,0,1,0,5,11,152,Multiple,12,0,Medium,Married,1
+20324,13,65,27,8772,Fracture,1,1,2,Rollover,2010,2-door Car,6455.71,3,5,4,2,50,69,Back,6,0,Low,Single,0
+20325,137,55,2,31741,Whiplash,0,,0,Rear-end,2015,4-door Car,24789.32,2,14,3,0,61,41,Leg,1,0,High,Divorced,0
+20326,224,50,25,48746,Whiplash,1,1,0,Rear-end,2018,4-door Car,53218.54,8,2,16,0,85,39,Multiple,1,0,High,Widowed,0
+20327,156,29,15,45140,Fracture,1,,1,Rear-end,2011,Van,53661.56,5,5,16,1,88,67,Back,,1,Medium,Divorced,0
+20328,148,64,2,6390,Whiplash,1,,1,Rollover,2023,SUV,5585.93,7,6,14,1,87,85,Back,6,0,Low,Widowed,0
+20329,107,46,17,44158,Fracture,1,,1,Rear-end,2023,4-door Car,37109.26,6,3,5,1,46,61,Arm,2,0,High,Widowed,0
+20330,188,67,19,39905,Neck Injury,1,3,1,Rollover,2011,Truck,32469.04,7,11,12,1,154,80,Back,6,0,High,Married,0
+20331,95,23,18,135583,Fracture,1,,5,Rollover,2018,4-door Car,81660.55,2,2,1,5,49,54,Leg,3,0,High,Widowed,1
+20332,72,52,11,36424,Neck Injury,1,1,1,Side-impact,2018,Truck,41089.02,2,8,14,1,110,63,Arm,,0,Low,Divorced,0
+20333,130,66,4,38280,Multiple Injuries,1,3,2,Front-end,2016,SUV,36110.52,5,10,5,2,159,22,Leg,3,0,Low,Single,0
+20334,38,71,12,23863,Neck Injury,1,3,1,Single-vehicle,2013,2-door Car,19766.77,5,7,11,1,135,59,Neck,,0,Medium,Single,0
+20335,11,52,11,3449,Multiple Injuries,1,3,2,Rear-end,2015,Truck,3934.78,4,2,15,2,180,17,Neck,3,0,High,Married,0
+20336,134,69,25,44737,Fracture,1,2,1,Side-impact,2019,Van,32257.85,7,15,2,1,167,42,Neck,,0,High,Single,0
+20337,75,22,19,35803,Multiple Injuries,1,,0,Rollover,2019,Van,35477.98,4,10,9,0,140,84,Back,3,0,Low,Married,0
+20338,60,60,27,49641,Back Strain,1,,2,Front-end,2013,Truck,45651.43,6,15,13,2,174,22,Arm,2,0,Medium,Single,0
+20339,222,44,9,19811,Multiple Injuries,1,,2,Rollover,2017,Truck,14693.38,3,3,4,2,79,18,Neck,6,0,Low,Married,0
+20340,13,34,26,19204,Neck Injury,1,,0,Rear-end,2016,Truck,22627.54,5,14,0,0,44,25,Back,2,0,Low,Single,0
+20341,134,77,4,35207,Back Strain,1,3,1,Rollover,2022,4-door Car,31611.33,2,5,19,1,61,55,Back,4,0,Low,Married,0
+20342,36,48,62,71664,Back Strain,1,,5,Front-end,2014,Truck,40614.5,0,3,2,5,37,151,Leg,22,0,Medium,Single,1
+20343,237,56,2,49460,Whiplash,1,3,2,Rollover,2016,SUV,36788.62,6,8,9,2,122,30,Leg,1,0,Low,Married,0
+20344,226,74,6,29760,Whiplash,1,3,1,Side-impact,2016,SUV,31950.05,4,15,2,1,155,75,Multiple,6,0,Low,Divorced,0
+20345,192,70,18,49351,Whiplash,1,1,2,Rear-end,2019,4-door Car,48608.54,7,9,20,2,64,15,Back,5,0,High,Married,0
+20346,181,44,26,21932,Fracture,1,1,1,Single-vehicle,2016,4-door Car,15442.05,6,15,10,1,102,40,Neck,,0,Low,Married,0
+20347,124,30,9,46957,Fracture,1,,2,Rollover,2018,Truck,40258.21,4,4,2,2,124,36,Neck,,0,Low,Married,0
+20348,111,70,44,80487,Back Strain,1,1,3,Rear-end,2022,SUV,41503.47,1,5,0,3,28,78,Leg,14,0,Low,Widowed,1
+20349,100,55,22,43417,Whiplash,1,,0,Rear-end,2018,SUV,48751.48,7,8,6,0,128,69,Back,2,0,Medium,Divorced,0
+20350,177,79,26,40205,Neck Injury,1,1,1,Side-impact,2012,Van,36294.07,5,6,12,1,124,31,Arm,4,0,Medium,Widowed,0
+20351,41,65,77,118489,Multiple Injuries,0,,4,Front-end,2014,Van,38163.07,1,4,1,4,57,122,Leg,14,0,Medium,Married,1
+20352,131,66,5,37416,Fracture,1,2,0,Rear-end,2011,Truck,26690.78,2,5,5,0,39,75,Leg,5,0,High,Widowed,0
+20353,34,72,24,10702,Multiple Injuries,0,,1,Single-vehicle,2010,4-door Car,7581.22,3,13,16,1,99,87,Arm,4,0,Low,Married,0
+20354,179,24,29,22538,Fracture,0,3,0,Rollover,2020,SUV,18853.08,6,3,10,0,69,18,Multiple,,0,High,Single,0
+20355,17,59,20,30694,Fracture,1,3,2,Rear-end,2019,Truck,20798.01,8,2,20,2,102,56,Leg,5,0,Low,Married,0
+20356,227,43,3,2344,Multiple Injuries,1,,1,Side-impact,2014,SUV,1807.13,8,12,4,1,60,53,Neck,3,0,Medium,Married,0
+20357,232,42,16,18595,Back Strain,1,2,1,Rollover,2020,Van,18005.92,5,12,13,1,53,20,Multiple,3,0,Low,Divorced,0
+20358,26,76,26,32300,Fracture,1,3,1,Rollover,2018,2-door Car,35689.01,6,8,9,1,175,21,Arm,,0,High,Divorced,0
+20359,155,23,25,33993,Fracture,0,2,0,Rollover,2021,Van,36430.51,8,8,1,0,51,68,Leg,2,0,Medium,Married,0
+20360,11,67,87,72978,Fracture,1,,5,Single-vehicle,2021,Truck,41392.25,0,4,0,5,10,73,Leg,21,0,High,Divorced,1
+20361,182,61,13,20834,Multiple Injuries,0,,0,Side-impact,2016,2-door Car,13899.35,2,13,6,0,36,41,Leg,1,0,Medium,Married,0
+20362,11,25,6,10989,Whiplash,1,2,1,Rear-end,2015,Truck,6722.81,5,11,7,1,81,52,Arm,6,0,Medium,Divorced,0
+20363,52,51,75,132900,Neck Injury,0,,2,Rollover,2019,Truck,67912.2,2,5,0,2,27,136,Neck,16,0,Low,Divorced,1
+20364,126,40,15,16211,Neck Injury,1,3,1,Rollover,2023,4-door Car,18691.95,8,15,14,1,63,52,Multiple,3,1,Low,Divorced,0
+20365,28,60,16,9460,Neck Injury,0,,1,Side-impact,2014,4-door Car,6248.73,5,9,9,1,90,41,Multiple,,0,Low,Single,0
+20366,35,57,8,8909,Fracture,1,2,1,Rear-end,2017,2-door Car,9458.01,8,10,8,1,68,80,Multiple,,0,High,Single,0
+20367,16,50,4,11947,Back Strain,1,2,0,Rear-end,2023,4-door Car,12389.15,7,9,16,0,157,27,Arm,,0,Medium,Single,0
+20368,104,50,53,80171,Fracture,0,,4,Side-impact,2018,4-door Car,38980.6,3,3,2,4,52,92,Arm,5,0,Medium,Widowed,1
+20369,224,51,26,45708,Fracture,1,,0,Rear-end,2012,Truck,48546.06,7,14,16,0,47,25,Neck,3,1,High,Married,0
+20370,20,80,21,47751,Multiple Injuries,1,2,1,Side-impact,2018,Truck,40168.22,7,13,17,1,107,55,Arm,,0,High,Married,0
+20371,165,68,20,43731,Multiple Injuries,1,3,1,Single-vehicle,2012,SUV,46584.02,4,3,1,1,167,57,Back,5,0,Low,Divorced,0
+20372,199,58,6,2534,Multiple Injuries,0,3,1,Front-end,2020,2-door Car,1887.33,8,6,13,1,159,29,Neck,6,0,High,Single,0
+20373,152,65,1,30697,Multiple Injuries,1,,2,Side-impact,2023,Truck,36633.8,6,13,20,2,166,44,Multiple,2,0,High,Married,0
+20374,67,57,34,99704,Neck Injury,0,,5,Single-vehicle,2011,Truck,71210.47,0,1,0,5,37,63,Multiple,16,0,High,Widowed,1
+20375,155,49,21,28749,Multiple Injuries,1,2,2,Single-vehicle,2021,2-door Car,34037.77,8,4,4,2,159,31,Back,3,0,Medium,Widowed,0
+20376,21,55,57,36133,Neck Injury,1,1,2,Front-end,2015,Truck,13023.53,2,1,2,2,19,60,Neck,12,0,Low,Married,1
+20377,113,21,30,20999,Neck Injury,1,,2,Rollover,2017,Truck,18757.91,2,10,11,2,47,20,Multiple,4,0,Low,Married,0
+20378,123,66,15,44726,Fracture,1,2,0,Front-end,2020,2-door Car,48299.02,7,11,13,0,129,44,Back,2,0,High,Single,0
+20379,209,67,23,21240,Whiplash,1,,2,Single-vehicle,2010,4-door Car,13829.18,6,10,18,2,43,87,Neck,6,0,Medium,Married,0
+20380,91,57,66,27189,Neck Injury,1,1,5,Rollover,2018,SUV,16162.41,3,1,1,5,37,76,Neck,14,0,Low,Single,1
+20381,79,27,6,17748,Back Strain,1,,1,Rollover,2015,SUV,17875.17,2,11,10,1,76,18,Leg,2,0,Medium,Single,0
+20382,31,68,86,66994,Back Strain,0,1,2,Rear-end,2020,SUV,29118.52,2,4,2,2,36,46,Multiple,16,0,High,Single,1
+20383,72,61,26,84852,Multiple Injuries,0,1,2,Rollover,2016,2-door Car,61359.78,1,2,1,2,44,73,Neck,8,0,Medium,Divorced,1
+20384,48,18,2,32600,Multiple Injuries,1,,2,Single-vehicle,2021,2-door Car,26995.8,4,15,20,2,84,89,Leg,2,0,Low,Widowed,0
+20385,218,26,24,37469,Back Strain,1,1,2,Rollover,2015,Van,33830.47,8,7,10,2,96,72,Leg,5,1,Low,Married,0
+20386,6,56,16,1280,Whiplash,1,2,2,Rollover,2018,2-door Car,1455.57,7,9,12,2,167,25,Leg,5,0,Medium,Divorced,0
+20387,220,67,26,46680,Multiple Injuries,1,,1,Front-end,2011,4-door Car,54230.43,5,2,7,1,35,50,Back,5,0,Medium,Divorced,0
+20388,64,65,87,59810,Back Strain,0,1,2,Rear-end,2019,Van,43957.84,3,2,2,2,22,174,Back,22,0,High,Single,1
+20389,120,56,39,142122,Whiplash,1,1,3,Front-end,2016,Truck,102872.68,0,5,2,3,26,173,Arm,15,0,Medium,Single,1
+20390,125,49,12,34898,Whiplash,1,1,0,Side-impact,2019,Truck,26758.38,5,10,14,0,110,15,Neck,2,0,Low,Married,0
+20391,40,24,90,30356,Whiplash,0,1,2,Front-end,2023,Van,18100.23,2,3,0,2,16,151,Back,8,1,Low,Widowed,1
+20392,166,46,19,9180,Fracture,0,,0,Rear-end,2019,2-door Car,7586.69,8,13,2,0,62,22,Neck,3,0,High,Single,0
+20393,103,43,4,41455,Whiplash,1,,2,Rollover,2015,Van,44459.86,6,2,14,2,128,74,Leg,4,0,High,Married,0
+20394,2,58,18,55754,Back Strain,1,,4,Front-end,2010,Van,26633.44,3,5,1,4,21,92,Arm,5,0,High,Divorced,1
+20395,232,52,25,10543,Whiplash,0,2,1,Rollover,2023,SUV,8658.94,2,10,18,1,67,22,Back,6,0,Low,Married,0
+20396,93,30,22,32177,Whiplash,1,3,2,Rollover,2022,4-door Car,25699.36,6,11,10,2,106,68,Neck,,0,High,Married,0
+20397,125,57,7,16664,Back Strain,1,2,2,Front-end,2011,Truck,13756.92,5,4,0,2,122,16,Back,,0,High,Divorced,0
+20398,4,32,35,79475,Back Strain,0,1,3,Rollover,2010,2-door Car,37346.0,1,2,0,3,11,75,Leg,9,1,Low,Divorced,1
+20399,100,69,12,44313,Neck Injury,0,3,1,Single-vehicle,2015,Truck,49942.2,2,3,4,1,63,39,Back,,0,Low,Married,0
+20400,81,68,5,22474,Fracture,1,2,0,Single-vehicle,2018,SUV,24966.4,6,9,6,0,50,75,Arm,4,0,High,Widowed,0
+20401,92,43,77,131693,Back Strain,1,1,5,Rollover,2017,4-door Car,57176.85,3,5,2,5,12,83,Leg,8,1,Medium,Widowed,1
+20402,221,41,9,37080,Fracture,0,2,1,Front-end,2016,Truck,33790.72,3,11,1,1,149,80,Leg,3,0,Medium,Widowed,0
+20403,57,34,43,24893,Back Strain,0,,4,Front-end,2018,4-door Car,17955.36,0,3,0,4,16,60,Leg,3,0,Medium,Divorced,1
+20404,202,61,28,18987,Multiple Injuries,0,1,2,Rear-end,2023,Truck,19820.39,4,2,9,2,102,59,Multiple,3,0,Low,Widowed,0
+20405,93,67,36,129371,Multiple Injuries,0,1,5,Rear-end,2023,SUV,60847.03,0,3,0,5,37,136,Back,7,0,High,Married,1
+20406,194,18,16,44178,Back Strain,1,2,1,Front-end,2012,Van,44684.18,5,14,17,1,106,56,Multiple,4,0,High,Widowed,0
+20407,58,78,13,5175,Multiple Injuries,1,,0,Rollover,2010,2-door Car,4126.05,5,12,9,0,53,36,Back,,0,Low,Single,0
+20408,104,36,7,16272,Fracture,1,2,0,Rollover,2018,2-door Car,13362.43,2,4,10,0,135,65,Arm,,0,Low,Married,0
+20409,85,45,27,47509,Fracture,1,,2,Single-vehicle,2023,4-door Car,55276.37,6,5,16,2,147,50,Multiple,1,0,Medium,Widowed,0
+20410,153,20,24,6970,Fracture,1,2,1,Rollover,2021,Truck,7110.72,7,14,9,1,130,37,Back,1,0,High,Single,0
+20411,17,33,29,11350,Whiplash,1,2,2,Rear-end,2015,Van,13049.98,7,13,6,2,156,67,Leg,4,0,Medium,Widowed,0
+20412,27,52,15,126154,Neck Injury,0,1,5,Rollover,2012,Truck,59523.1,3,2,1,5,12,32,Arm,9,0,Low,Single,1
+20413,68,63,15,10191,Whiplash,1,,0,Rear-end,2012,SUV,7157.68,2,11,3,0,75,52,Back,,0,Medium,Divorced,0
+20414,92,22,78,61666,Back Strain,0,,2,Side-impact,2022,SUV,30543.74,2,4,0,2,48,31,Back,2,0,Low,Single,1
+20415,4,20,53,55371,Neck Injury,1,,3,Front-end,2023,Van,43154.64,0,2,2,3,20,41,Back,14,0,High,Married,1
+20416,107,78,14,8917,Neck Injury,1,,1,Single-vehicle,2023,SUV,6279.11,5,12,10,1,33,64,Neck,1,0,Low,Married,0
+20417,202,56,16,7672,Neck Injury,1,3,0,Rollover,2021,2-door Car,5762.93,2,11,10,0,129,32,Leg,5,0,Low,Widowed,0
+20418,169,65,8,33992,Neck Injury,1,1,0,Side-impact,2017,4-door Car,32965.75,2,6,7,0,139,46,Arm,,0,Low,Single,0
+20419,93,58,66,91164,Whiplash,0,1,2,Side-impact,2018,4-door Car,51091.63,3,3,0,2,24,114,Multiple,11,0,Medium,Divorced,1
+20420,81,20,18,133881,Back Strain,0,,2,Side-impact,2022,Van,82629.14,1,2,0,2,15,74,Neck,19,0,Medium,Widowed,1
+20421,190,30,8,28788,Fracture,0,,1,Rollover,2012,Truck,27229.22,7,5,8,1,153,25,Multiple,2,0,High,Widowed,0
+20422,215,79,26,32588,Multiple Injuries,0,1,1,Rollover,2018,2-door Car,31190.3,3,10,5,1,95,63,Leg,3,0,Low,Widowed,0
+20423,118,32,10,8364,Whiplash,1,1,5,Rollover,2019,2-door Car,4201.05,3,4,2,5,33,128,Neck,16,0,Medium,Married,1
+20424,56,36,54,138590,Whiplash,1,1,2,Side-impact,2020,SUV,86681.55,3,2,0,2,40,38,Multiple,12,0,Medium,Married,1
+20425,160,55,22,11579,Neck Injury,0,3,2,Front-end,2016,Van,13317.35,5,13,18,2,50,81,Multiple,3,0,High,Widowed,0
+20426,193,44,25,48687,Back Strain,1,,2,Rollover,2010,2-door Car,51901.06,4,15,4,2,98,41,Neck,3,0,Low,Widowed,0
+20427,173,36,24,29242,Back Strain,0,3,0,Side-impact,2021,SUV,21019.51,3,10,3,0,145,87,Arm,1,0,Medium,Single,0
+20428,48,23,10,6616,Multiple Injuries,1,,1,Rear-end,2010,2-door Car,4087.36,3,9,15,1,55,16,Back,,0,High,Single,0
+20429,139,79,25,18421,Whiplash,1,2,2,Front-end,2019,SUV,15799.18,4,12,10,2,110,45,Neck,5,0,Low,Widowed,0
+20430,108,64,27,10100,Fracture,0,,2,Side-impact,2018,2-door Car,7753.57,7,14,7,2,124,72,Leg,5,0,Low,Divorced,0
+20431,212,65,11,45428,Back Strain,1,2,2,Single-vehicle,2021,Van,43954.11,2,7,13,2,151,27,Multiple,2,0,Low,Married,0
+20432,28,37,27,45109,Whiplash,1,2,0,Rear-end,2021,Truck,51327.06,2,9,17,0,91,46,Neck,6,0,Low,Divorced,0
+20433,202,35,8,48131,Whiplash,1,3,0,Front-end,2019,Truck,48096.63,6,12,15,0,53,57,Arm,4,0,High,Widowed,0
+20434,63,34,4,20069,Multiple Injuries,0,,2,Rear-end,2016,SUV,19172.32,3,13,3,2,176,62,Neck,,0,High,Married,0
+20435,114,38,25,24922,Neck Injury,1,1,2,Side-impact,2023,Truck,24878.28,6,5,3,2,131,16,Arm,3,0,Low,Divorced,0
+20436,86,64,14,88922,Back Strain,0,,4,Side-impact,2015,4-door Car,70997.49,3,2,1,4,28,126,Neck,2,1,Low,Widowed,1
+20437,82,70,22,11432,Multiple Injuries,1,2,1,Rollover,2013,2-door Car,11509.04,4,14,12,1,130,24,Back,2,0,Medium,Single,0
+20438,187,37,15,43902,Back Strain,0,,2,Rollover,2020,Truck,39049.29,3,5,6,2,80,16,Back,6,0,Low,Single,0
+20439,127,29,2,8690,Multiple Injuries,1,3,1,Side-impact,2014,Truck,10270.16,7,13,12,1,92,19,Neck,,0,Medium,Widowed,0
+20440,173,46,12,1760,Whiplash,0,,1,Single-vehicle,2021,4-door Car,1733.33,6,5,0,1,180,88,Arm,3,0,Medium,Widowed,0
+20441,38,24,11,5161,Multiple Injuries,1,3,0,Single-vehicle,2018,2-door Car,4351.75,7,2,12,0,172,83,Back,4,0,High,Single,0
+20442,77,64,33,6395,Multiple Injuries,0,1,2,Front-end,2011,SUV,2043.66,1,2,0,2,45,95,Multiple,2,0,Low,Widowed,1
+20443,174,18,8,20700,Back Strain,0,2,2,Rear-end,2018,2-door Car,19053.55,3,11,15,2,110,81,Back,2,0,Low,Married,0
+20444,110,33,27,149722,Fracture,0,1,4,Rollover,2012,2-door Car,54535.65,3,1,2,4,26,96,Leg,13,0,High,Widowed,1
+20445,42,52,7,5624,Fracture,1,,2,Rollover,2015,2-door Car,5725.69,3,13,11,2,174,80,Multiple,3,0,Low,Single,0
+20446,142,25,22,36937,Fracture,1,1,1,Rear-end,2013,2-door Car,42313.08,8,6,4,1,87,50,Back,,0,High,Divorced,0
+20447,212,49,4,35665,Multiple Injuries,1,2,2,Single-vehicle,2020,Van,27199.28,2,2,5,2,111,64,Arm,,0,Medium,Married,0
+20448,181,50,23,11190,Fracture,1,,2,Front-end,2012,Truck,11651.63,2,13,20,2,124,46,Multiple,3,0,Medium,Divorced,0
+20449,139,78,23,15992,Whiplash,1,2,1,Front-end,2010,Van,16989.05,8,3,20,1,50,24,Arm,,0,Low,Widowed,0
+20450,193,26,16,33624,Multiple Injuries,1,3,2,Single-vehicle,2021,2-door Car,22689.98,2,11,6,2,31,69,Multiple,5,0,Medium,Married,0
+20451,231,66,17,15750,Back Strain,0,1,2,Single-vehicle,2020,2-door Car,12788.6,2,8,15,2,127,36,Leg,,0,Medium,Widowed,0
+20452,60,18,24,42364,Neck Injury,1,,1,Front-end,2017,SUV,49034.86,7,10,1,1,148,77,Neck,,0,Low,Divorced,0
+20453,53,43,12,1580,Fracture,0,1,2,Rollover,2013,SUV,1435.57,3,8,3,2,154,15,Leg,,0,Medium,Widowed,0
+20454,143,69,9,8123,Fracture,1,2,0,Rollover,2012,SUV,5555.52,7,8,0,0,121,40,Neck,,0,Low,Married,0
+20455,176,80,9,8785,Whiplash,1,3,2,Side-impact,2022,4-door Car,5942.7,8,14,12,2,158,64,Leg,,1,High,Single,0
+20456,66,21,22,23422,Neck Injury,1,1,1,Rear-end,2013,SUV,20801.45,4,9,2,1,139,46,Back,5,0,High,Widowed,0
+20457,91,70,23,136683,Back Strain,1,,3,Rear-end,2019,2-door Car,56681.36,1,4,0,3,27,79,Arm,5,0,Medium,Divorced,1
+20458,65,32,11,28923,Whiplash,1,3,0,Front-end,2010,4-door Car,22634.39,4,7,8,0,119,68,Leg,,0,Medium,Divorced,0
+20459,31,45,6,17532,Multiple Injuries,1,2,0,Single-vehicle,2022,Van,11538.38,2,12,17,0,63,57,Leg,6,0,Low,Divorced,0
+20460,50,25,23,39205,Neck Injury,1,,2,Front-end,2019,Truck,23259.57,1,2,2,2,38,55,Back,3,1,High,Married,1
+20461,25,46,80,71198,Whiplash,1,1,4,Side-impact,2018,Van,37324.92,0,4,0,4,40,137,Leg,17,1,High,Married,1
+20462,150,21,26,46469,Neck Injury,0,2,2,Side-impact,2019,4-door Car,42727.4,6,3,5,2,142,80,Neck,6,0,Low,Married,0
+20463,8,74,30,34606,Neck Injury,1,3,1,Rear-end,2013,4-door Car,27063.49,3,6,8,1,171,30,Leg,,0,Low,Divorced,0
+20464,19,59,8,14760,Neck Injury,1,,1,Rear-end,2014,2-door Car,14459.04,4,7,2,1,170,48,Leg,3,0,Low,Divorced,0
+20465,3,54,84,32903,Fracture,1,1,4,Side-impact,2022,Truck,24184.13,1,4,0,4,30,98,Back,7,0,High,Widowed,1
+20466,236,48,3,33503,Multiple Injuries,0,,0,Side-impact,2020,2-door Car,23898.22,5,13,5,0,102,17,Back,1,0,Low,Widowed,0
+20467,117,61,61,31275,Back Strain,1,,2,Rear-end,2012,SUV,18816.5,3,4,0,2,17,33,Back,21,1,High,Single,1
+20468,8,79,26,7969,Multiple Injuries,1,3,0,Front-end,2010,Van,5748.78,5,14,18,0,143,35,Neck,3,0,Low,Single,0
+20469,38,26,75,113864,Fracture,0,,2,Rear-end,2020,Truck,47064.27,3,2,1,2,51,103,Back,8,1,Low,Married,1
+20470,37,42,19,92483,Neck Injury,0,,2,Single-vehicle,2020,SUV,55698.18,1,4,2,2,31,76,Leg,22,0,Low,Divorced,1
+20471,175,41,30,18393,Fracture,1,1,0,Rear-end,2022,2-door Car,20545.5,3,14,20,0,67,55,Multiple,,0,Medium,Divorced,0
+20472,42,28,33,105930,Fracture,0,1,5,Single-vehicle,2016,Truck,57270.45,3,5,2,5,31,65,Multiple,21,1,High,Widowed,1
+20473,216,32,13,6479,Neck Injury,1,3,2,Single-vehicle,2010,Truck,7041.22,3,13,2,2,90,61,Back,,1,Low,Single,0
+20474,98,72,28,10132,Back Strain,1,,2,Rollover,2021,2-door Car,11987.09,5,5,6,2,87,22,Arm,,1,Medium,Single,0
+20475,175,55,3,32249,Fracture,1,1,0,Side-impact,2012,Van,26416.66,2,5,2,0,33,87,Leg,3,0,Medium,Widowed,0
+20476,119,68,21,46563,Fracture,0,,0,Single-vehicle,2020,SUV,52555.39,2,11,5,0,158,35,Multiple,,0,High,Divorced,0
+20477,114,77,6,18814,Fracture,1,1,2,Rollover,2011,SUV,13680.01,6,2,7,2,130,38,Arm,4,0,Medium,Married,0
+20478,48,61,64,56047,Multiple Injuries,0,,2,Rear-end,2013,SUV,26978.27,2,1,0,2,28,71,Back,18,0,High,Married,1
+20479,14,33,9,6573,Fracture,1,3,1,Front-end,2015,4-door Car,4123.96,4,3,9,1,32,60,Neck,3,0,Medium,Widowed,0
+20480,134,24,17,10842,Back Strain,0,2,2,Side-impact,2021,4-door Car,12157.0,2,6,5,2,68,74,Back,,0,High,Divorced,0
+20481,39,39,10,24613,Back Strain,1,1,2,Front-end,2010,Van,26200.66,5,5,6,2,49,34,Neck,3,0,Medium,Single,0
+20482,49,77,10,11582,Back Strain,0,2,0,Rear-end,2020,Van,7443.52,7,14,14,0,96,75,Arm,6,0,Low,Divorced,0
+20483,108,44,28,41611,Whiplash,1,,1,Single-vehicle,2020,2-door Car,37761.46,6,7,11,1,51,67,Back,2,0,High,Single,0
+20484,14,38,58,46472,Fracture,0,,3,Rear-end,2023,2-door Car,22962.35,3,1,1,3,39,149,Back,21,0,High,Single,1
+20485,107,67,14,14072,Back Strain,1,,1,Side-impact,2017,SUV,16856.33,5,5,15,1,59,50,Multiple,4,0,Low,Widowed,0
+20486,104,43,65,129101,Fracture,0,,2,Rear-end,2014,SUV,100224.01,3,3,1,2,50,75,Arm,3,0,Medium,Married,1
+20487,72,29,27,4522,Neck Injury,0,2,1,Single-vehicle,2016,Truck,3159.61,4,8,15,1,151,83,Neck,1,1,High,Married,0
+20488,86,57,88,42910,Whiplash,0,1,2,Rollover,2018,4-door Car,16102.11,3,2,1,2,30,59,Arm,22,0,High,Single,1
+20489,96,32,63,148153,Multiple Injuries,1,1,3,Rear-end,2014,Truck,70230.86,1,5,0,3,33,123,Arm,1,0,Medium,Widowed,1
+20490,218,52,14,35286,Fracture,1,1,1,Front-end,2021,Van,30241.17,3,10,19,1,71,84,Neck,2,0,Low,Single,0
+20491,3,59,62,32177,Back Strain,0,,5,Rollover,2011,2-door Car,17751.43,0,3,1,5,23,87,Leg,15,0,Medium,Widowed,1
+20492,171,63,26,49572,Whiplash,1,1,2,Rear-end,2010,4-door Car,38178.5,7,6,9,2,136,45,Leg,,0,High,Divorced,0
+20493,152,45,8,37420,Fracture,1,,2,Front-end,2012,Van,31282.77,2,14,18,2,139,31,Back,3,1,Medium,Married,0
+20494,103,28,74,36030,Multiple Injuries,1,1,4,Side-impact,2020,2-door Car,25893.64,1,3,0,4,15,53,Multiple,1,0,High,Single,1
+20495,12,65,24,9555,Neck Injury,1,2,0,Rear-end,2022,SUV,7107.33,3,6,6,0,167,46,Neck,6,0,Low,Single,0
+20496,154,73,4,8270,Whiplash,1,1,0,Rollover,2017,2-door Car,6363.58,3,3,2,0,156,61,Arm,1,0,High,Single,0
+20497,54,44,50,123195,Fracture,1,,4,Single-vehicle,2015,Van,37583.12,1,5,2,4,48,38,Multiple,4,1,Low,Married,1
+20498,71,77,4,13638,Back Strain,1,3,2,Front-end,2011,SUV,14409.59,3,15,11,2,59,42,Arm,,0,Low,Single,0
+20499,147,59,10,31608,Neck Injury,1,3,1,Side-impact,2019,4-door Car,36456.95,4,4,6,1,101,65,Arm,,0,Medium,Widowed,0
+20500,197,35,27,21889,Neck Injury,1,2,0,Single-vehicle,2016,Van,20581.9,4,12,2,0,145,36,Leg,4,0,Medium,Single,0
+20501,104,40,64,53736,Neck Injury,0,,3,Side-impact,2021,Truck,33771.86,2,2,1,3,17,32,Multiple,11,0,Medium,Married,1
+20502,104,36,20,14905,Back Strain,1,,1,Side-impact,2015,2-door Car,15348.56,8,15,2,1,176,68,Arm,3,0,Medium,Single,0
+20503,113,25,4,30673,Whiplash,0,2,0,Single-vehicle,2016,Van,29012.0,4,2,20,0,177,15,Neck,2,0,Medium,Single,0
+20504,13,46,48,77004,Fracture,0,1,5,Rear-end,2017,SUV,26172.4,2,4,2,5,13,130,Multiple,10,0,Low,Single,1
+20505,106,20,27,32560,Whiplash,1,1,3,Rear-end,2010,SUV,12538.72,1,3,2,3,10,43,Neck,9,1,Medium,Divorced,1
+20506,208,69,13,18688,Back Strain,1,3,1,Single-vehicle,2018,Truck,12557.23,4,15,4,1,179,67,Arm,5,0,Medium,Divorced,0
+20507,129,32,3,18289,Whiplash,1,2,2,Side-impact,2013,Truck,20142.14,3,12,20,2,82,24,Arm,,0,Low,Widowed,0
+20508,27,57,77,139722,Back Strain,1,1,5,Rollover,2018,4-door Car,87695.77,0,2,0,5,33,128,Neck,15,1,Medium,Widowed,1
+20509,40,56,23,43611,Neck Injury,0,,2,Rear-end,2015,Van,18328.88,3,2,1,2,11,151,Neck,22,0,Medium,Widowed,1
+20510,51,52,65,138149,Multiple Injuries,0,1,4,Front-end,2012,Van,66987.12,0,4,2,4,37,79,Multiple,10,0,Medium,Widowed,1
+20511,7,61,41,34119,Fracture,0,,2,Rollover,2021,Truck,20048.84,1,1,2,2,16,100,Neck,8,1,Low,Divorced,1
+20512,49,68,7,23782,Whiplash,1,2,2,Side-impact,2015,4-door Car,14313.53,3,10,19,2,152,54,Leg,5,0,Medium,Married,0
+20513,176,48,14,22892,Whiplash,0,1,0,Rear-end,2017,2-door Car,23064.19,8,2,19,0,120,75,Multiple,3,0,High,Divorced,0
+20514,140,50,6,10606,Neck Injury,1,,2,Front-end,2010,SUV,8499.72,5,13,11,2,169,47,Multiple,2,0,High,Widowed,0
+20515,88,53,12,43771,Back Strain,1,,3,Rollover,2011,2-door Car,20948.68,0,2,2,3,57,140,Leg,12,0,High,Widowed,1
+20516,230,51,6,18387,Fracture,1,2,1,Rollover,2011,Van,17531.8,4,6,6,1,40,89,Leg,2,0,Medium,Single,0
+20517,133,77,22,10642,Whiplash,1,,1,Side-impact,2017,SUV,10368.26,7,4,9,1,154,51,Multiple,,0,Low,Single,0
+20518,7,45,12,44270,Back Strain,1,,0,Rollover,2021,Van,35864.5,4,14,16,0,173,34,Neck,5,0,Medium,Married,0
+20519,120,42,41,106250,Back Strain,0,,4,Front-end,2022,4-door Car,80760.31,2,2,2,4,37,112,Arm,19,0,High,Married,1
+20520,27,37,19,42177,Fracture,1,,1,Rear-end,2016,Van,27736.67,6,9,10,1,158,60,Neck,3,0,Medium,Single,0
+20521,163,76,10,16902,Multiple Injuries,1,3,2,Rollover,2023,2-door Car,19267.39,4,2,12,2,62,66,Neck,3,0,Low,Divorced,0
+20522,172,24,11,39950,Back Strain,0,,1,Single-vehicle,2018,Truck,40523.51,8,2,3,1,179,80,Back,,0,Low,Married,0
+20523,85,64,30,1422,Multiple Injuries,1,1,0,Rollover,2023,Truck,910.49,3,11,3,0,163,27,Neck,,0,Low,Divorced,0
+20524,53,70,8,36829,Back Strain,1,2,2,Single-vehicle,2013,Van,35735.0,5,4,20,2,35,38,Back,,0,Medium,Widowed,0
+20525,176,24,19,33306,Fracture,1,,1,Rear-end,2019,Van,33925.21,2,9,13,1,138,33,Leg,,0,Low,Widowed,0
+20526,117,42,27,127659,Fracture,1,1,4,Single-vehicle,2018,2-door Car,38879.83,1,3,2,4,42,83,Back,12,1,High,Married,1
+20527,190,54,11,31112,Multiple Injuries,1,2,2,Single-vehicle,2019,SUV,24322.05,5,3,20,2,153,63,Back,4,0,High,Divorced,0
+20528,154,40,19,41466,Back Strain,1,,0,Rear-end,2013,4-door Car,46077.8,3,5,3,0,57,78,Arm,3,0,Medium,Single,0
+20529,33,27,14,24105,Multiple Injuries,0,1,2,Side-impact,2019,4-door Car,18362.6,2,1,2,2,38,126,Leg,5,1,Medium,Widowed,1
+20530,63,30,24,11622,Multiple Injuries,1,1,0,Single-vehicle,2016,2-door Car,11032.36,7,12,3,0,82,19,Leg,,0,Low,Widowed,0
+20531,27,56,70,136294,Fracture,0,,2,Side-impact,2011,2-door Car,70796.42,3,1,2,2,15,62,Multiple,17,0,High,Divorced,1
+20532,106,38,42,107347,Multiple Injuries,1,,3,Rear-end,2016,Van,84166.21,0,5,2,3,25,162,Neck,20,0,High,Widowed,1
+20533,73,59,1,3115,Back Strain,1,,1,Rollover,2010,2-door Car,3528.72,2,4,6,1,170,57,Multiple,5,0,High,Single,0
+20534,24,78,14,40200,Fracture,1,3,1,Front-end,2016,4-door Car,46952.01,4,13,1,1,56,19,Neck,1,0,Low,Single,0
+20535,213,30,18,40854,Whiplash,1,3,0,Single-vehicle,2017,SUV,38055.4,2,8,12,0,62,70,Leg,4,0,Low,Divorced,0
+20536,20,33,8,7028,Whiplash,1,,2,Rear-end,2013,2-door Car,7390.23,8,14,17,2,175,20,Back,,0,Medium,Married,0
+20537,86,40,20,43939,Neck Injury,1,1,2,Side-impact,2021,Truck,36851.25,7,3,2,2,49,47,Leg,1,0,Medium,Divorced,0
+20538,68,51,29,18533,Multiple Injuries,1,1,0,Side-impact,2023,SUV,14974.32,5,13,19,0,154,50,Multiple,,0,Low,Single,0
+20539,214,68,5,3350,Whiplash,1,3,1,Front-end,2011,Van,3925.62,2,9,1,1,99,50,Arm,2,0,Medium,Single,0
+20540,104,46,2,15709,Neck Injury,1,,1,Single-vehicle,2015,4-door Car,14444.35,7,6,1,1,168,59,Neck,4,0,Medium,Widowed,0
+20541,206,64,30,49196,Back Strain,1,3,1,Rollover,2014,Truck,57632.33,7,6,17,1,148,69,Back,4,0,Low,Single,0
+20542,180,78,9,6605,Multiple Injuries,1,2,1,Rear-end,2022,2-door Car,6226.2,2,11,8,1,122,49,Leg,6,0,High,Divorced,0
+20543,222,29,15,31325,Multiple Injuries,0,,0,Single-vehicle,2014,SUV,36948.82,5,12,17,0,85,67,Neck,,0,Medium,Married,0
+20544,207,35,9,33435,Whiplash,0,1,2,Single-vehicle,2015,4-door Car,33220.58,3,3,20,2,39,38,Neck,6,0,High,Divorced,0
+20545,10,61,28,24156,Neck Injury,1,,0,Rollover,2019,2-door Car,19562.44,2,10,14,0,58,80,Arm,,0,Medium,Married,0
+20546,78,70,56,92814,Multiple Injuries,1,1,5,Rear-end,2012,2-door Car,71581.85,2,5,0,5,20,124,Multiple,2,0,Low,Divorced,1
+20547,205,65,17,39108,Multiple Injuries,1,2,2,Rollover,2019,Van,24229.74,7,4,12,2,50,24,Neck,1,0,High,Single,0
+20548,174,51,17,29902,Back Strain,1,,2,Rollover,2021,Truck,23199.14,3,7,7,2,122,44,Leg,5,1,Low,Divorced,0
+20549,25,76,12,43816,Back Strain,1,,1,Single-vehicle,2020,SUV,32329.99,8,15,4,1,167,46,Leg,3,0,Medium,Divorced,0
+20550,53,46,74,43901,Whiplash,0,,3,Side-impact,2017,2-door Car,32407.84,0,2,0,3,36,97,Arm,18,0,Low,Married,1
+20551,39,50,28,35688,Whiplash,1,2,0,Rear-end,2019,2-door Car,30027.54,6,5,9,0,60,58,Leg,2,0,Medium,Widowed,0
+20552,195,71,14,19958,Fracture,1,3,0,Rollover,2020,SUV,20641.05,6,15,16,0,51,34,Arm,4,0,Low,Divorced,0
+20553,30,32,10,33328,Back Strain,1,3,2,Rollover,2021,Van,30159.73,5,6,10,2,128,55,Leg,1,0,High,Divorced,0
+20554,37,30,25,80456,Whiplash,0,1,3,Side-impact,2012,Van,59752.63,2,3,2,3,58,57,Multiple,8,0,Low,Single,1
+20555,16,79,29,36378,Fracture,1,,1,Front-end,2023,2-door Car,39997.71,2,7,6,1,102,88,Neck,3,0,Medium,Widowed,0
+20556,28,73,5,19248,Multiple Injuries,1,,1,Rear-end,2017,SUV,20829.89,7,14,7,1,49,56,Neck,,0,Medium,Single,0
+20557,209,51,11,13477,Fracture,1,3,0,Side-impact,2014,Truck,15761.48,7,2,7,0,65,90,Back,1,0,High,Widowed,0
+20558,56,58,29,6813,Fracture,1,3,0,Single-vehicle,2019,4-door Car,4100.87,2,9,17,0,83,37,Leg,,0,Medium,Married,0
+20559,221,32,29,20144,Neck Injury,1,3,1,Rollover,2022,Truck,19312.16,6,9,9,1,54,43,Leg,,0,Low,Widowed,0
+20560,60,40,24,96115,Back Strain,1,,5,Rollover,2018,2-door Car,69208.61,3,5,1,5,53,90,Multiple,1,0,Medium,Divorced,1
+20561,111,43,26,29963,Multiple Injuries,1,,0,Side-impact,2012,2-door Car,22801.55,7,5,10,0,41,54,Multiple,1,0,High,Divorced,0
+20562,70,21,12,104401,Multiple Injuries,0,1,4,Rollover,2012,4-door Car,71349.84,0,1,2,4,23,122,Leg,18,0,Low,Divorced,1
+20563,61,53,24,17299,Back Strain,1,,0,Side-impact,2010,2-door Car,18217.11,6,3,16,0,131,77,Leg,,0,High,Single,0
+20564,102,59,13,9597,Whiplash,1,1,0,Single-vehicle,2012,Truck,6183.67,7,13,13,0,35,16,Back,4,0,High,Divorced,0
+20565,114,50,24,2535,Neck Injury,1,1,1,Rollover,2018,SUV,2995.25,6,9,12,1,104,69,Multiple,,1,High,Married,0
+20566,133,64,13,25427,Back Strain,1,2,0,Rear-end,2015,2-door Car,24072.45,2,8,7,0,144,62,Multiple,,0,Low,Married,0
+20567,131,55,8,6497,Back Strain,0,2,2,Rear-end,2023,SUV,6716.72,6,14,7,2,45,78,Multiple,2,0,High,Widowed,0
+20568,74,62,7,37858,Fracture,1,2,2,Rear-end,2011,Truck,28069.57,5,13,15,2,161,86,Back,5,0,Low,Married,0
+20569,37,28,7,29678,Neck Injury,1,,1,Rear-end,2010,Truck,26624.45,7,14,16,1,154,32,Leg,4,0,High,Divorced,0
+20570,163,74,12,37949,Back Strain,1,,2,Side-impact,2021,Van,38366.98,8,11,11,2,162,47,Arm,1,0,Low,Divorced,0
+20571,44,48,3,1367,Back Strain,1,,2,Front-end,2018,2-door Car,897.17,5,7,3,2,45,74,Back,,0,Medium,Divorced,0
+20572,228,45,19,48796,Back Strain,1,2,1,Front-end,2014,Van,45705.62,7,12,6,1,49,90,Neck,,0,Low,Widowed,0
+20573,203,72,19,40634,Back Strain,1,3,2,Side-impact,2012,Truck,46547.78,3,4,0,2,89,42,Neck,,0,Medium,Single,0
+20574,19,26,17,29815,Neck Injury,1,2,2,Single-vehicle,2018,2-door Car,31484.77,3,10,12,2,126,64,Multiple,2,0,Low,Married,0
+20575,219,35,23,10364,Fracture,1,2,2,Front-end,2023,Truck,11124.5,7,3,17,2,141,59,Back,,0,High,Married,0
+20576,51,77,24,1699,Neck Injury,0,1,0,Rollover,2020,Truck,1616.96,4,3,11,0,94,79,Neck,4,0,High,Divorced,0
+20577,20,80,19,2994,Back Strain,1,3,2,Side-impact,2021,4-door Car,2612.83,3,9,20,2,169,28,Neck,,0,Medium,Single,0
+20578,82,65,17,87375,Multiple Injuries,0,1,3,Rear-end,2015,Truck,54832.41,0,3,2,3,30,73,Arm,19,0,High,Single,1
+20579,106,68,74,43669,Whiplash,1,,3,Front-end,2021,SUV,22782.09,2,5,0,3,54,159,Multiple,14,0,Medium,Single,1
+20580,151,71,23,6642,Whiplash,1,1,0,Side-impact,2017,SUV,4712.5,2,4,10,0,35,36,Back,1,0,High,Married,0
+20581,103,63,10,12665,Multiple Injuries,1,2,0,Front-end,2015,SUV,13946.26,4,5,5,0,105,48,Multiple,2,0,Medium,Married,0
+20582,107,57,59,45816,Neck Injury,0,,5,Rear-end,2022,Van,21692.08,2,2,1,5,54,158,Back,18,1,Medium,Married,1
+20583,14,77,4,34884,Neck Injury,1,,0,Rear-end,2020,4-door Car,30710.06,4,7,18,0,126,90,Arm,2,0,Medium,Divorced,0
+20584,237,24,6,24462,Neck Injury,1,1,0,Single-vehicle,2014,SUV,21120.62,6,9,18,0,177,70,Arm,3,0,High,Widowed,0
+20585,230,32,25,34224,Multiple Injuries,0,2,2,Side-impact,2013,4-door Car,28763.56,2,4,16,2,72,53,Leg,5,0,Low,Single,0
+20586,202,27,26,23682,Whiplash,1,,0,Side-impact,2016,4-door Car,23567.5,3,4,9,0,108,25,Multiple,,0,Medium,Single,0
+20587,94,24,16,37033,Fracture,1,2,2,Front-end,2012,SUV,30580.92,5,13,7,2,54,64,Arm,,0,High,Widowed,0
+20588,94,49,22,49524,Whiplash,1,,2,Side-impact,2016,4-door Car,35008.32,3,7,11,2,117,79,Arm,4,0,Low,Single,0
+20589,56,25,53,105680,Multiple Injuries,1,1,3,Rear-end,2020,Truck,46761.5,3,4,0,3,26,137,Neck,6,0,Medium,Single,1
+20590,109,69,26,1801,Whiplash,0,,2,Single-vehicle,2021,Truck,1495.54,5,2,15,2,132,69,Multiple,2,0,Medium,Widowed,0
+20591,222,52,12,8318,Fracture,1,3,1,Rollover,2021,2-door Car,9334.36,2,4,0,1,116,90,Arm,4,0,Medium,Single,0
+20592,63,49,56,18126,Fracture,1,1,4,Front-end,2010,SUV,9295.94,2,1,2,4,27,75,Neck,10,0,High,Single,1
+20593,15,52,24,26966,Multiple Injuries,1,,0,Single-vehicle,2013,Truck,18219.11,3,12,15,0,140,50,Neck,3,0,Low,Divorced,0
+20594,43,56,24,42799,Whiplash,1,,2,Rollover,2014,2-door Car,50852.06,2,7,20,2,107,69,Back,1,1,High,Divorced,0
+20595,163,50,18,16974,Neck Injury,1,,2,Front-end,2012,2-door Car,15000.79,8,8,8,2,77,50,Arm,,0,Low,Single,0
+20596,174,26,9,18501,Fracture,1,3,1,Single-vehicle,2023,Truck,12179.0,3,2,10,1,86,23,Multiple,5,0,Medium,Widowed,0
+20597,148,18,11,23321,Whiplash,1,1,1,Rollover,2019,Van,25947.26,5,5,17,1,73,64,Leg,,0,Low,Married,0
+20598,141,41,10,20124,Multiple Injuries,1,2,0,Rollover,2014,4-door Car,13956.8,6,4,19,0,120,87,Arm,6,0,High,Married,0
+20599,223,25,4,26935,Neck Injury,1,3,1,Front-end,2019,SUV,19047.72,3,14,12,1,170,67,Neck,1,0,High,Divorced,0
+20600,142,43,8,27474,Whiplash,1,2,0,Rollover,2012,Van,31714.51,3,8,9,0,30,83,Arm,6,0,Medium,Widowed,0
+20601,4,59,38,41325,Neck Injury,1,,5,Rear-end,2011,Van,31933.67,2,5,0,5,20,175,Arm,21,0,High,Married,1
+20602,47,47,12,48386,Multiple Injuries,1,,2,Rollover,2020,4-door Car,55780.9,4,4,9,2,46,18,Back,3,0,Medium,Single,0
+20603,220,39,28,11437,Multiple Injuries,1,1,0,Rear-end,2014,Van,11999.3,7,12,13,0,163,75,Multiple,,0,High,Single,0
+20604,217,64,2,20199,Multiple Injuries,1,3,0,Rear-end,2014,4-door Car,16523.27,7,10,20,0,142,69,Leg,,0,Medium,Divorced,0
+20605,32,70,71,60072,Fracture,0,1,2,Front-end,2022,Van,31785.36,3,2,1,2,31,105,Leg,23,0,High,Single,1
+20606,43,51,10,2700,Back Strain,1,2,2,Side-impact,2021,Van,2091.77,7,4,18,2,108,75,Leg,5,0,Medium,Divorced,0
+20607,13,72,7,39222,Back Strain,1,2,1,Single-vehicle,2020,Van,40503.92,7,15,16,1,133,76,Leg,1,1,High,Divorced,0
+20608,130,59,6,35421,Whiplash,1,2,0,Side-impact,2021,SUV,35465.17,2,7,7,0,109,41,Arm,2,0,Medium,Single,0
+20609,222,70,26,35348,Whiplash,1,2,2,Rear-end,2018,Truck,21905.31,7,3,10,2,159,23,Multiple,4,0,High,Married,0
+20610,103,67,33,69248,Back Strain,0,1,3,Single-vehicle,2011,SUV,22167.42,2,5,1,3,15,78,Neck,24,1,Low,Married,1
+20611,98,57,71,126705,Multiple Injuries,0,,4,Single-vehicle,2011,4-door Car,88061.0,0,2,1,4,17,143,Multiple,3,0,Medium,Divorced,1
+20612,154,45,28,8308,Back Strain,1,3,0,Front-end,2020,Van,7920.54,7,11,14,0,30,47,Arm,4,0,High,Divorced,0
+20613,82,34,28,35877,Fracture,1,,2,Rollover,2018,4-door Car,32355.22,7,9,3,2,76,77,Back,,0,Low,Widowed,0
+20614,30,77,28,30045,Neck Injury,1,1,0,Single-vehicle,2011,4-door Car,32066.28,8,5,6,0,108,79,Multiple,6,0,High,Married,0
+20615,55,67,13,12257,Neck Injury,1,1,1,Front-end,2023,4-door Car,14390.01,5,12,19,1,136,49,Leg,2,0,Medium,Divorced,0
+20616,86,46,10,28872,Back Strain,1,1,1,Front-end,2013,SUV,18281.3,5,7,20,1,65,73,Leg,,0,Low,Divorced,0
+20617,103,38,18,37698,Fracture,1,3,2,Rear-end,2019,Truck,32573.41,4,3,2,2,92,35,Arm,3,0,Low,Divorced,0
+20618,156,42,2,7647,Back Strain,0,3,1,Side-impact,2023,Van,6598.4,4,3,15,1,64,24,Leg,6,0,High,Married,0
+20619,118,33,11,38534,Back Strain,1,3,2,Side-impact,2017,SUV,42016.93,7,2,4,2,47,55,Arm,2,0,Low,Widowed,0
+20620,56,61,23,17975,Neck Injury,1,1,0,Rear-end,2018,Van,12070.47,5,8,12,0,154,21,Arm,,0,Low,Divorced,0
+20621,131,36,19,22872,Multiple Injuries,1,3,0,Side-impact,2017,2-door Car,27092.72,8,3,17,0,70,80,Arm,,0,Medium,Widowed,0
+20622,231,65,5,43627,Whiplash,1,,2,Rear-end,2016,4-door Car,35071.13,6,14,13,2,35,66,Leg,,0,Medium,Married,0
+20623,63,55,22,22405,Whiplash,1,1,2,Single-vehicle,2011,Van,25882.57,7,15,18,2,69,39,Neck,1,0,Low,Divorced,0
+20624,89,73,11,16080,Whiplash,1,,0,Rollover,2017,2-door Car,13741.49,4,5,6,0,120,18,Arm,,0,High,Married,0
+20625,120,46,13,14017,Multiple Injuries,1,1,0,Front-end,2021,SUV,16561.73,6,11,16,0,61,35,Arm,,0,Low,Married,0
+20626,210,50,12,32324,Neck Injury,1,,1,Side-impact,2016,2-door Car,19707.53,5,14,13,1,132,27,Arm,2,0,Medium,Single,0
+20627,76,64,21,22185,Neck Injury,0,1,2,Front-end,2023,Van,13434.45,6,4,4,2,150,19,Arm,,0,Low,Widowed,0
+20628,120,53,29,52609,Whiplash,0,,3,Front-end,2010,2-door Car,16571.31,1,3,1,3,50,125,Arm,9,0,Low,Married,1
+20629,17,52,13,40223,Multiple Injuries,1,,0,Rollover,2023,4-door Car,24494.32,3,3,13,0,46,29,Multiple,3,1,High,Single,0
+20630,126,75,29,17833,Back Strain,0,2,2,Side-impact,2022,2-door Car,17851.89,2,9,15,2,176,40,Neck,,0,High,Widowed,0
+20631,163,24,8,15825,Neck Injury,1,2,1,Rollover,2012,SUV,16240.82,5,12,18,1,163,81,Back,2,0,High,Single,0
+20632,210,42,21,4146,Neck Injury,1,1,0,Side-impact,2023,Van,4066.31,8,14,7,0,71,65,Arm,4,0,Medium,Married,0
+20633,73,52,15,8721,Multiple Injuries,1,3,1,Front-end,2015,2-door Car,6997.32,3,6,10,1,154,85,Leg,,0,Medium,Single,0
+20634,38,24,8,30978,Back Strain,1,,2,Rollover,2018,Van,24083.17,8,7,9,2,145,70,Back,,1,Low,Married,0
+20635,56,64,24,24195,Whiplash,1,3,2,Side-impact,2012,Van,22139.08,8,10,11,2,168,44,Back,4,0,High,Married,0
+20636,162,45,28,14251,Whiplash,1,2,1,Front-end,2010,Van,11883.39,6,8,15,1,149,56,Leg,,0,Low,Single,0
+20637,53,28,28,131073,Back Strain,1,,5,Rollover,2014,2-door Car,90854.09,3,4,2,5,22,93,Multiple,12,0,High,Married,1
+20638,19,63,45,90844,Fracture,0,,4,Side-impact,2019,2-door Car,51065.27,3,2,2,4,38,106,Leg,4,0,Medium,Single,1
+20639,234,34,4,42084,Multiple Injuries,1,3,2,Front-end,2019,4-door Car,47104.78,5,14,9,2,87,81,Arm,,1,High,Widowed,0
+20640,169,24,28,19363,Back Strain,1,2,2,Single-vehicle,2017,Truck,17517.59,5,12,8,2,121,25,Back,,0,High,Widowed,0
+20641,32,67,27,47434,Multiple Injuries,1,3,1,Rear-end,2011,2-door Car,45725.27,8,12,12,1,40,28,Back,6,0,Medium,Widowed,0
+20642,189,65,2,23760,Whiplash,1,2,2,Front-end,2015,Truck,26564.79,2,8,20,2,140,18,Neck,1,0,High,Widowed,0
+20643,70,40,27,45761,Neck Injury,1,1,1,Rollover,2020,SUV,39702.44,2,7,14,1,97,35,Back,6,0,Medium,Single,0
+20644,163,52,24,15914,Neck Injury,1,3,0,Rollover,2015,SUV,15654.14,4,11,15,0,77,63,Back,6,0,Low,Divorced,0
+20645,25,57,49,137676,Multiple Injuries,1,1,3,Front-end,2015,Truck,68698.34,0,2,0,3,15,133,Back,9,0,Medium,Single,1
+20646,194,70,29,20261,Back Strain,1,2,0,Side-impact,2021,4-door Car,17536.33,2,5,17,0,69,50,Arm,,0,High,Married,0
+20647,38,35,12,131687,Neck Injury,1,1,3,Rollover,2015,SUV,66654.93,3,5,1,3,57,96,Leg,23,0,Low,Divorced,1
+20648,25,79,23,9814,Back Strain,1,3,0,Front-end,2019,Van,10572.96,6,4,3,0,159,75,Back,,0,Medium,Divorced,0
+20649,19,47,20,29696,Whiplash,1,1,0,Front-end,2015,Van,27794.72,6,12,1,0,118,76,Leg,1,0,High,Single,0
+20650,131,45,23,9739,Multiple Injuries,1,,1,Single-vehicle,2012,SUV,7653.83,7,12,9,1,114,44,Neck,4,0,High,Single,0
+20651,97,55,4,5653,Whiplash,1,3,0,Rear-end,2015,Truck,5876.48,3,11,5,0,76,18,Multiple,3,0,High,Widowed,0
+20652,103,62,16,10077,Neck Injury,1,,1,Rear-end,2013,SUV,8193.55,7,8,8,1,157,26,Arm,,0,Low,Divorced,0
+20653,78,23,81,20504,Multiple Injuries,1,,3,Front-end,2019,2-door Car,6168.92,0,1,1,3,34,108,Back,1,1,Low,Widowed,1
+20654,28,42,22,45546,Whiplash,0,,5,Front-end,2018,SUV,29749.91,1,5,0,5,38,37,Neck,20,0,Medium,Married,1
+20655,48,75,4,33614,Back Strain,0,,2,Front-end,2015,4-door Car,38723.31,5,12,17,2,129,72,Back,5,0,Medium,Married,0
+20656,16,40,2,32485,Multiple Injuries,1,3,2,Side-impact,2016,SUV,21416.33,6,3,20,2,112,82,Leg,5,0,Low,Widowed,0
+20657,80,78,21,28939,Whiplash,1,2,0,Single-vehicle,2022,2-door Car,25892.99,4,10,15,0,129,54,Back,6,0,Low,Divorced,0
+20658,197,75,19,36572,Fracture,0,1,2,Single-vehicle,2023,Van,22556.8,4,8,6,2,120,83,Back,,0,High,Divorced,0
+20659,17,76,7,7465,Back Strain,1,,0,Rear-end,2016,SUV,7669.89,2,13,6,0,156,41,Neck,4,0,Low,Divorced,0
+20660,105,70,8,25365,Neck Injury,1,1,0,Rollover,2020,2-door Car,24331.4,6,12,8,0,138,88,Arm,5,0,Medium,Widowed,0
+20661,236,30,27,32995,Fracture,1,,2,Rear-end,2012,4-door Car,27626.09,7,14,14,2,62,43,Multiple,,0,Medium,Married,0
+20662,71,79,22,47859,Fracture,1,3,1,Side-impact,2018,4-door Car,36890.81,6,6,3,1,60,65,Multiple,1,1,Low,Widowed,0
+20663,34,32,2,26432,Back Strain,0,1,0,Front-end,2013,2-door Car,22773.0,4,9,4,0,143,20,Multiple,4,0,Low,Married,0
+20664,70,76,6,23945,Whiplash,1,1,1,Rollover,2017,2-door Car,19826.95,4,10,2,1,87,38,Back,2,0,High,Divorced,0
+20665,42,53,11,4716,Back Strain,0,,2,Rear-end,2020,Truck,4341.38,6,13,5,2,112,62,Neck,,0,High,Single,0
+20666,202,54,4,15714,Back Strain,1,,2,Rollover,2021,Van,10125.39,7,15,15,2,176,64,Leg,4,0,Medium,Widowed,0
+20667,236,27,15,36157,Whiplash,1,,1,Rollover,2012,Truck,35515.43,3,8,8,1,71,62,Multiple,3,0,Low,Widowed,0
+20668,81,42,36,111376,Multiple Injuries,0,1,5,Side-impact,2012,4-door Car,74257.12,3,4,1,5,33,116,Back,11,0,High,Married,1
+20669,229,64,22,41558,Multiple Injuries,1,2,1,Rollover,2023,2-door Car,40992.81,3,8,4,1,150,28,Back,3,0,Low,Divorced,0
+20670,46,60,13,34914,Back Strain,1,1,2,Side-impact,2022,Truck,25273.27,6,12,5,2,99,87,Leg,5,0,Medium,Married,0
+20671,39,66,30,32895,Whiplash,1,3,2,Front-end,2023,2-door Car,34249.96,2,12,3,2,46,25,Leg,,0,Medium,Married,0
+20672,60,37,27,5326,Back Strain,1,3,1,Rollover,2012,2-door Car,4713.79,7,4,9,1,107,27,Multiple,1,0,High,Widowed,0
+20673,71,60,70,78723,Fracture,1,,2,Rollover,2017,4-door Car,49747.78,1,4,0,2,58,40,Neck,5,1,High,Divorced,1
+20674,155,54,6,30316,Back Strain,1,3,2,Rear-end,2016,4-door Car,24443.71,4,3,11,2,47,37,Leg,,0,Medium,Single,0
+20675,210,49,1,41754,Neck Injury,1,1,1,Front-end,2013,Truck,46378.33,3,10,8,1,163,18,Arm,1,0,Medium,Single,0
+20676,200,60,15,44215,Neck Injury,0,1,2,Rollover,2021,SUV,26812.27,6,2,9,2,127,40,Leg,3,0,High,Widowed,0
+20677,93,26,12,48128,Whiplash,1,,1,Side-impact,2022,2-door Car,36577.45,5,12,2,1,111,80,Back,,0,Medium,Single,0
+20678,103,35,21,24768,Whiplash,0,,4,Single-vehicle,2022,2-door Car,18206.46,0,2,2,4,50,147,Neck,21,1,High,Married,1
+20679,96,25,33,29039,Back Strain,1,,2,Rollover,2018,4-door Car,14998.2,1,2,0,2,55,50,Arm,13,0,High,Married,1
+20680,193,61,19,5015,Back Strain,1,1,0,Front-end,2013,4-door Car,5940.34,4,4,17,0,177,39,Back,5,0,Medium,Divorced,0
+20681,135,58,10,15303,Whiplash,1,3,0,Single-vehicle,2015,Truck,14053.21,7,12,8,0,102,35,Neck,,0,High,Widowed,0
+20682,96,63,21,88466,Fracture,0,1,2,Front-end,2022,Van,51717.27,2,4,1,2,57,152,Back,12,0,Low,Married,1
+20683,46,46,69,126016,Back Strain,0,1,5,Front-end,2023,Truck,92538.74,3,4,0,5,19,128,Back,14,1,Medium,Divorced,1
+20684,102,62,32,44593,Back Strain,0,,3,Front-end,2016,Van,15492.64,3,4,0,3,27,116,Leg,7,0,Low,Married,1
+20685,191,49,14,29515,Back Strain,1,,2,Rollover,2017,Truck,18767.3,2,3,10,2,152,52,Neck,,0,Medium,Married,0
+20686,85,61,20,29114,Fracture,1,3,1,Side-impact,2015,4-door Car,23426.82,4,14,4,1,124,87,Leg,,0,High,Married,0
+20687,237,38,21,32207,Back Strain,1,3,1,Rollover,2023,Van,32818.86,3,7,20,1,176,44,Arm,4,0,Low,Divorced,0
+20688,30,42,25,10722,Back Strain,1,,1,Front-end,2021,2-door Car,9409.77,7,6,2,1,145,64,Arm,6,0,Low,Married,0
+20689,89,40,27,41675,Multiple Injuries,1,,1,Rear-end,2019,SUV,48926.47,5,7,19,1,167,40,Neck,5,0,High,Married,0
+20690,135,36,8,25642,Fracture,1,1,1,Rollover,2012,Van,19400.55,3,6,0,1,37,68,Back,,0,High,Widowed,0
+20691,33,77,9,30880,Neck Injury,1,2,1,Rollover,2012,Van,21546.23,3,7,0,1,61,21,Neck,4,0,High,Widowed,0
+20692,107,29,11,41178,Whiplash,1,,1,Side-impact,2011,4-door Car,32712.15,8,11,1,1,160,22,Neck,5,0,High,Married,0
+20693,66,23,25,24613,Multiple Injuries,1,2,1,Rear-end,2012,4-door Car,25856.21,5,8,17,1,45,82,Arm,6,0,Low,Single,0
+20694,228,34,8,16680,Back Strain,0,1,0,Single-vehicle,2023,SUV,16442.17,7,5,15,0,40,20,Leg,1,0,Medium,Widowed,0
+20695,98,38,73,11163,Multiple Injuries,1,1,2,Front-end,2011,Van,3572.89,0,2,0,2,47,155,Back,1,0,Medium,Married,1
+20696,1,60,89,78771,Whiplash,0,1,5,Front-end,2016,Truck,29927.6,1,5,1,5,31,80,Neck,11,1,Medium,Widowed,1
+20697,15,22,59,32978,Back Strain,1,,3,Single-vehicle,2020,SUV,22421.07,2,2,2,3,29,122,Back,15,0,High,Single,1
+20698,61,71,6,22884,Back Strain,1,2,2,Rear-end,2020,Van,18225.17,5,11,5,2,155,76,Neck,2,0,Low,Single,0
+20699,225,18,9,1000,Whiplash,1,3,0,Front-end,2016,2-door Car,658.34,4,5,20,0,78,69,Neck,2,0,Medium,Married,0
+20700,233,80,26,14412,Multiple Injuries,0,3,0,Front-end,2019,SUV,16259.25,5,4,0,0,58,26,Neck,3,0,High,Widowed,0
+20701,89,29,37,22080,Whiplash,0,1,2,Front-end,2020,SUV,7034.26,3,4,1,2,21,33,Arm,19,1,Low,Divorced,1
+20702,35,32,40,122437,Neck Injury,1,,5,Rollover,2019,Truck,70948.84,3,2,2,5,57,42,Multiple,10,0,Low,Divorced,1
+20703,101,64,18,36439,Multiple Injuries,0,2,1,Rollover,2017,SUV,25666.82,5,7,14,1,118,52,Arm,,0,Low,Divorced,0
+20704,91,77,12,43301,Multiple Injuries,1,3,0,Side-impact,2023,4-door Car,49096.6,4,10,20,0,67,58,Arm,6,0,Low,Widowed,0
+20705,134,52,2,35050,Neck Injury,0,,2,Single-vehicle,2022,Truck,35007.31,3,13,7,2,115,77,Multiple,,0,High,Widowed,0
+20706,45,67,62,32899,Neck Injury,0,1,3,Side-impact,2021,Truck,23594.33,1,1,2,3,16,156,Leg,5,1,Low,Single,1
+20707,54,19,1,3038,Neck Injury,1,,2,Rollover,2014,SUV,1952.83,4,9,3,2,138,60,Back,,0,Medium,Widowed,0
+20708,128,58,20,39884,Neck Injury,0,1,1,Rollover,2019,2-door Car,31579.32,2,6,15,1,128,83,Arm,3,0,Low,Widowed,0
+20709,28,48,9,36634,Multiple Injuries,0,,2,Rollover,2014,4-door Car,35856.6,2,9,12,2,116,45,Multiple,3,0,Medium,Single,0
+20710,17,57,13,137722,Multiple Injuries,0,,5,Rollover,2021,4-door Car,60235.55,3,5,2,5,56,42,Arm,9,0,Medium,Married,1
+20711,77,41,64,33750,Back Strain,1,,3,Front-end,2012,Van,18261.22,1,1,1,3,59,75,Arm,13,0,Low,Widowed,1
+20712,239,25,4,11776,Fracture,0,3,2,Rollover,2011,2-door Car,7232.9,5,7,13,2,35,82,Leg,2,0,Medium,Widowed,0
+20713,12,36,55,129420,Neck Injury,0,,3,Single-vehicle,2018,SUV,46656.61,1,1,2,3,21,80,Arm,15,0,Low,Married,1
+20714,35,53,2,16220,Neck Injury,1,3,2,Side-impact,2010,SUV,13534.39,4,2,16,2,33,29,Back,2,0,Medium,Married,0
+20715,61,50,71,61130,Multiple Injuries,0,1,2,Side-impact,2011,4-door Car,22804.93,1,5,0,2,58,47,Arm,16,0,High,Divorced,1
+20716,217,34,14,4910,Fracture,1,,1,Single-vehicle,2012,Van,5245.74,2,5,11,1,130,72,Arm,6,0,High,Married,0
+20717,67,38,73,24675,Neck Injury,0,,5,Front-end,2017,Van,8220.9,0,2,2,5,12,124,Multiple,9,0,Medium,Divorced,1
+20718,126,50,16,26303,Multiple Injuries,1,3,2,Single-vehicle,2015,Van,24622.57,7,11,19,2,176,32,Neck,,0,Medium,Divorced,0
+20719,229,36,20,34653,Back Strain,1,2,0,Single-vehicle,2016,4-door Car,32560.27,4,6,6,0,115,81,Leg,2,0,Low,Divorced,0
+20720,147,38,7,31322,Neck Injury,1,,2,Side-impact,2017,Truck,32375.85,4,12,7,2,82,58,Arm,,0,High,Divorced,0
+20721,123,52,11,10590,Fracture,1,,0,Single-vehicle,2017,Van,12495.23,8,10,12,0,30,23,Leg,,0,High,Widowed,0
+20722,7,47,90,133335,Neck Injury,0,1,5,Rear-end,2011,Van,65793.14,0,2,0,5,17,122,Multiple,2,0,Medium,Married,1
+20723,196,61,14,14427,Neck Injury,0,1,0,Single-vehicle,2019,SUV,9620.78,6,13,8,0,102,70,Back,1,0,Low,Single,0
+20724,87,66,8,12261,Back Strain,1,1,2,Side-impact,2016,Truck,11890.45,3,3,18,2,99,77,Multiple,,0,Low,Married,0
+20725,77,24,1,16648,Multiple Injuries,1,3,1,Rollover,2023,2-door Car,14445.46,3,3,2,1,134,71,Multiple,5,0,Medium,Married,0
+20726,131,45,26,35336,Fracture,1,,2,Side-impact,2023,Truck,34254.11,8,9,19,2,82,62,Back,,0,Low,Divorced,0
+20727,76,33,23,20049,Neck Injury,1,2,0,Rollover,2015,2-door Car,20287.49,6,5,20,0,46,72,Arm,,0,Medium,Widowed,0
+20728,28,45,9,23821,Neck Injury,1,2,1,Rear-end,2016,4-door Car,16552.23,3,15,18,1,162,82,Neck,6,0,High,Married,0
+20729,90,55,16,70638,Whiplash,0,1,5,Side-impact,2018,2-door Car,26454.97,1,4,1,5,21,88,Multiple,14,0,Low,Married,1
+20730,126,78,14,12005,Neck Injury,1,1,2,Side-impact,2022,4-door Car,12335.35,2,14,3,2,98,37,Multiple,6,0,Low,Married,0
+20731,89,72,6,18847,Multiple Injuries,1,,2,Front-end,2023,Van,21427.21,5,4,5,2,42,75,Leg,,0,Medium,Married,0
+20732,187,25,23,17267,Multiple Injuries,0,1,0,Rollover,2018,Van,20542.79,3,2,9,0,147,82,Arm,5,0,High,Divorced,0
+20733,153,63,27,27555,Multiple Injuries,1,2,0,Rollover,2011,Truck,24851.62,5,4,1,0,82,24,Arm,2,0,Medium,Divorced,0
+20734,63,32,12,61510,Neck Injury,0,,5,Rollover,2017,Truck,45062.14,1,3,1,5,25,66,Arm,1,1,High,Widowed,1
+20735,58,47,5,28249,Fracture,1,,0,Rear-end,2023,Van,32153.67,2,6,11,0,43,59,Leg,3,0,Medium,Widowed,0
+20736,112,50,18,97401,Back Strain,0,1,3,Single-vehicle,2018,SUV,29758.74,0,2,2,3,55,173,Neck,9,0,Medium,Widowed,1
+20737,162,47,12,41748,Multiple Injuries,1,3,2,Single-vehicle,2021,2-door Car,28137.26,5,14,15,2,140,80,Back,,0,Medium,Divorced,0
+20738,118,64,24,42628,Back Strain,1,,0,Rollover,2012,Van,27960.29,5,6,12,0,86,20,Back,,0,Medium,Married,0
+20739,151,34,30,14802,Whiplash,0,,0,Rear-end,2017,Truck,11239.23,5,14,2,0,86,74,Leg,1,0,High,Divorced,0
+20740,72,54,18,36908,Whiplash,1,2,2,Rollover,2013,Truck,36869.8,6,4,18,2,163,50,Leg,6,0,Medium,Divorced,0
+20741,191,43,2,39777,Neck Injury,1,1,0,Rollover,2018,Truck,37112.28,8,14,7,0,93,74,Arm,,0,High,Divorced,0
+20742,68,28,20,32534,Neck Injury,1,2,0,Side-impact,2011,Truck,28023.94,8,8,4,0,136,75,Arm,2,0,Medium,Married,0
+20743,223,33,10,16940,Multiple Injuries,1,,0,Rollover,2012,Truck,16241.89,6,8,2,0,55,25,Neck,,0,High,Married,0
+20744,6,48,6,3142,Whiplash,0,2,2,Rear-end,2015,Van,3177.81,8,13,11,2,176,26,Neck,,0,Low,Single,0
+20745,55,68,6,26615,Back Strain,1,2,2,Single-vehicle,2014,2-door Car,20622.82,8,10,2,2,102,32,Arm,,0,High,Married,0
+20746,14,43,28,23194,Neck Injury,1,2,1,Front-end,2023,4-door Car,27160.7,4,6,20,1,132,68,Back,1,0,Medium,Married,0
+20747,15,23,2,39514,Whiplash,1,,1,Single-vehicle,2016,Van,26698.26,7,3,9,1,115,55,Leg,5,0,High,Married,0
+20748,173,20,12,11258,Neck Injury,1,1,0,Rollover,2023,4-door Car,12436.41,8,6,12,0,77,78,Leg,3,0,High,Widowed,0
+20749,240,66,19,46865,Back Strain,0,1,1,Side-impact,2014,Truck,39810.91,5,7,4,1,40,32,Neck,4,0,Low,Divorced,0
+20750,210,57,12,23097,Multiple Injuries,0,3,0,Side-impact,2019,Truck,16783.14,4,12,16,0,100,82,Neck,4,1,Medium,Divorced,0
+20751,199,47,2,19644,Neck Injury,1,3,0,Front-end,2017,2-door Car,17379.25,5,9,19,0,176,44,Back,6,0,High,Divorced,0
+20752,7,51,8,3657,Neck Injury,1,1,1,Single-vehicle,2021,2-door Car,2199.14,2,3,8,1,167,84,Arm,,0,High,Married,0
+20753,147,36,25,8593,Fracture,1,2,2,Rear-end,2013,2-door Car,8897.47,3,10,20,2,81,16,Back,,0,High,Divorced,0
+20754,38,62,42,113940,Whiplash,0,1,3,Side-impact,2011,2-door Car,75722.35,2,1,1,3,29,168,Neck,23,0,Low,Single,1
+20755,209,66,9,12729,Neck Injury,0,1,2,Rear-end,2011,SUV,13487.65,8,10,14,2,160,30,Back,4,0,Medium,Married,0
+20756,70,64,1,41654,Neck Injury,1,1,0,Rollover,2010,Truck,29048.47,4,4,16,0,166,39,Neck,6,0,High,Widowed,0
+20757,25,59,71,22537,Fracture,1,,5,Side-impact,2010,2-door Car,13042.81,3,4,1,5,51,124,Multiple,7,1,Medium,Single,1
+20758,101,59,11,28232,Multiple Injuries,1,,1,Single-vehicle,2017,SUV,31540.91,2,4,3,1,163,86,Neck,4,0,High,Single,0
+20759,169,38,8,21451,Whiplash,1,1,0,Single-vehicle,2016,SUV,13577.36,4,12,4,0,96,63,Neck,2,0,Medium,Divorced,0
+20760,110,19,1,19687,Back Strain,1,1,2,Single-vehicle,2011,4-door Car,18933.85,8,3,11,2,59,27,Multiple,6,0,Low,Married,0
+20761,40,68,80,146900,Whiplash,1,,4,Front-end,2016,SUV,110639.16,2,1,1,4,58,40,Neck,10,1,Low,Single,1
+20762,76,20,23,130036,Multiple Injuries,0,1,5,Rear-end,2012,2-door Car,74248.24,2,2,2,5,45,93,Arm,3,0,Low,Married,1
+20763,106,63,75,67544,Fracture,1,,4,Side-impact,2020,Van,39739.2,1,4,2,4,25,45,Leg,14,0,Medium,Married,1
+20764,157,44,30,38901,Neck Injury,1,,0,Side-impact,2021,Van,39840.17,4,12,19,0,157,15,Back,3,0,High,Single,0
+20765,69,26,23,3634,Whiplash,1,,0,Rear-end,2013,Truck,3774.82,7,8,4,0,85,50,Neck,4,0,Medium,Married,0
+20766,43,64,21,9076,Back Strain,1,2,1,Rollover,2020,Truck,9037.08,7,6,14,1,81,33,Leg,2,0,Medium,Single,0
+20767,116,47,6,5024,Fracture,1,3,1,Single-vehicle,2010,2-door Car,4594.8,3,8,3,1,103,33,Multiple,1,0,Medium,Divorced,0
+20768,63,46,7,46117,Multiple Injuries,1,2,1,Side-impact,2018,2-door Car,32110.11,3,9,4,1,34,45,Leg,3,0,High,Divorced,0
+20769,182,24,9,44141,Multiple Injuries,1,2,0,Single-vehicle,2023,Van,28152.28,2,5,9,0,94,46,Back,5,0,High,Widowed,0
+20770,6,27,1,22454,Neck Injury,1,2,2,Single-vehicle,2022,4-door Car,18070.48,5,5,5,2,57,54,Arm,3,0,High,Divorced,0
+20771,61,59,35,69194,Whiplash,0,1,4,Rear-end,2010,Van,37066.67,1,5,1,4,41,88,Back,14,1,Low,Widowed,1
+20772,58,47,14,36060,Multiple Injuries,1,,2,Rollover,2010,2-door Car,43050.76,6,9,4,2,86,42,Leg,,0,High,Widowed,0
+20773,29,39,30,16512,Whiplash,1,,1,Rollover,2020,4-door Car,17744.78,6,13,20,1,91,20,Arm,2,0,Medium,Single,0
+20774,75,34,83,77789,Back Strain,0,1,4,Side-impact,2013,4-door Car,52636.99,1,1,2,4,16,176,Neck,1,0,High,Married,1
+20775,27,32,26,82332,Neck Injury,0,1,3,Rollover,2022,4-door Car,50166.79,0,1,2,3,56,82,Neck,12,0,Low,Widowed,1
+20776,49,41,2,35932,Back Strain,0,2,0,Front-end,2023,Van,23388.01,3,5,2,0,69,68,Multiple,,0,High,Divorced,0
+20777,46,71,20,35920,Whiplash,1,,1,Side-impact,2022,Truck,30709.15,6,15,14,1,101,55,Leg,1,0,Medium,Widowed,0
+20778,229,55,4,46515,Back Strain,0,,2,Rear-end,2023,Van,47452.82,8,3,17,2,152,65,Back,4,0,High,Married,0
+20779,67,76,2,34319,Back Strain,1,1,0,Rear-end,2023,Truck,31690.22,2,7,16,0,167,26,Arm,2,0,Low,Married,0
+20780,62,62,21,6857,Whiplash,1,1,1,Rear-end,2010,2-door Car,7080.21,6,3,10,1,147,36,Neck,6,0,Low,Divorced,0
+20781,96,60,84,26250,Multiple Injuries,0,,5,Rear-end,2021,4-door Car,20384.29,0,4,2,5,51,125,Leg,2,0,Medium,Widowed,1
+20782,209,76,17,43310,Whiplash,1,,0,Side-impact,2022,4-door Car,28195.86,8,4,19,0,177,84,Leg,3,0,High,Single,0
+20783,126,20,17,29487,Multiple Injuries,1,,0,Side-impact,2014,Truck,17741.66,4,5,12,0,118,58,Arm,,0,High,Single,0
+20784,20,37,75,64728,Fracture,1,1,2,Rear-end,2020,Truck,31270.44,1,5,1,2,56,40,Back,18,0,Low,Widowed,1
+20785,163,53,15,41507,Fracture,1,3,2,Front-end,2011,Van,48640.53,8,10,5,2,62,23,Neck,,0,High,Single,0
+20786,193,34,28,43190,Back Strain,0,2,0,Rollover,2011,Van,39276.9,5,13,6,0,165,23,Leg,1,0,High,Married,0
+20787,171,60,22,48877,Neck Injury,1,,0,Rear-end,2022,Truck,36444.14,5,14,4,0,124,82,Neck,,0,Medium,Divorced,0
+20788,167,42,6,24244,Whiplash,1,2,0,Rear-end,2023,Truck,17260.6,8,5,11,0,117,84,Arm,2,0,Medium,Widowed,0
+20789,226,36,17,38729,Back Strain,1,1,0,Rollover,2015,Van,40218.83,4,5,17,0,158,81,Neck,,1,High,Divorced,0
+20790,88,60,17,81382,Fracture,0,,3,Side-impact,2011,4-door Car,63873.96,2,2,2,3,26,180,Neck,11,1,Low,Single,1
+20791,122,51,15,48267,Back Strain,1,,0,Rear-end,2015,Truck,46523.3,3,5,18,0,53,40,Neck,1,0,High,Single,0
+20792,198,57,25,34088,Whiplash,1,2,0,Rear-end,2013,Van,29896.13,6,15,13,0,171,82,Neck,,0,Medium,Widowed,0
+20793,17,58,77,8439,Multiple Injuries,0,1,4,Side-impact,2010,Truck,4524.46,3,3,2,4,28,60,Leg,24,1,High,Divorced,1
+20794,8,24,49,23589,Back Strain,1,1,2,Rollover,2019,4-door Car,13436.64,1,2,1,2,43,152,Back,11,1,High,Married,1
+20795,161,56,17,10691,Neck Injury,0,2,1,Rear-end,2010,SUV,9097.63,2,6,1,1,105,31,Back,3,0,Medium,Widowed,0
+20796,208,65,2,35035,Multiple Injuries,1,,0,Rear-end,2016,2-door Car,29986.79,8,2,1,0,79,22,Arm,1,0,Low,Widowed,0
+20797,96,33,22,51008,Fracture,1,1,4,Rollover,2020,Van,24376.6,3,5,2,4,21,141,Back,19,0,High,Married,1
+20798,218,34,10,3643,Multiple Injuries,0,3,0,Side-impact,2018,Truck,3920.91,5,14,6,0,117,53,Neck,6,0,Low,Married,0
+20799,163,64,4,4499,Multiple Injuries,0,3,2,Side-impact,2014,2-door Car,2748.14,8,2,16,2,124,87,Arm,,0,Medium,Married,0
+20800,159,63,19,41879,Multiple Injuries,1,3,2,Front-end,2012,Van,45432.1,8,14,9,2,171,73,Arm,,0,High,Married,0
+20801,73,26,47,10576,Fracture,1,1,3,Rollover,2022,Van,8213.79,1,1,0,3,59,87,Multiple,10,0,Low,Widowed,1
+20802,11,53,16,11158,Back Strain,1,,1,Front-end,2019,Van,13204.44,2,12,14,1,74,42,Leg,5,0,High,Married,0
+20803,139,26,22,37775,Back Strain,1,2,0,Rollover,2022,Van,43001.19,5,12,3,0,66,87,Leg,2,0,High,Married,0
+20804,74,23,26,37085,Back Strain,1,2,2,Side-impact,2020,Van,23870.97,8,5,0,2,173,76,Leg,,0,High,Divorced,0
+20805,198,25,9,13585,Back Strain,1,1,0,Rear-end,2017,2-door Car,12940.62,8,6,16,0,99,20,Multiple,6,1,Medium,Widowed,0
+20806,105,22,2,8653,Whiplash,1,3,0,Single-vehicle,2018,SUV,5581.48,7,5,19,0,115,18,Neck,,0,Medium,Single,0
+20807,88,21,15,27724,Whiplash,1,3,0,Rollover,2014,Truck,31136.95,5,12,13,0,66,21,Arm,1,0,High,Divorced,0
+20808,20,63,15,10157,Fracture,1,2,2,Rollover,2023,2-door Car,6886.62,3,7,0,2,172,26,Back,3,0,High,Single,0
+20809,73,19,13,35339,Whiplash,1,,0,Rollover,2016,Van,25410.99,5,5,2,0,63,55,Neck,1,0,Medium,Single,0
+20810,116,30,23,25603,Multiple Injuries,1,,5,Front-end,2018,Truck,9122.61,3,2,2,5,52,111,Neck,5,0,Low,Married,1
+20811,234,60,18,20446,Neck Injury,1,3,0,Rear-end,2014,4-door Car,22873.65,4,2,4,0,131,52,Arm,6,0,Low,Divorced,0
+20812,107,48,18,8096,Multiple Injuries,1,3,1,Side-impact,2019,2-door Car,8098.96,3,4,2,1,33,35,Back,3,0,Medium,Widowed,0
+20813,70,41,72,119800,Whiplash,0,1,3,Front-end,2016,4-door Car,88336.52,1,1,2,3,21,169,Multiple,22,1,Medium,Single,1
+20814,185,55,18,48132,Whiplash,1,1,1,Front-end,2022,2-door Car,42692.74,2,8,15,1,90,66,Arm,6,0,High,Married,0
+20815,108,30,33,63696,Neck Injury,1,1,3,Rollover,2011,Van,21853.75,3,3,0,3,59,115,Back,18,1,High,Single,1
+20816,203,77,6,5767,Fracture,1,,2,Single-vehicle,2013,Van,4837.12,5,14,19,2,40,86,Multiple,6,0,Medium,Single,0
+20817,38,75,30,3476,Multiple Injuries,1,3,2,Front-end,2014,Van,3607.33,7,15,17,2,140,47,Multiple,2,0,High,Single,0
+20818,78,40,15,42029,Back Strain,1,1,2,Rear-end,2018,Van,41730.58,2,7,5,2,90,84,Arm,3,0,Medium,Widowed,0
+20819,163,22,24,42144,Back Strain,1,3,2,Front-end,2023,Van,37739.22,6,4,19,2,177,70,Multiple,5,0,Low,Widowed,0
+20820,15,68,21,35874,Neck Injury,1,2,2,Rollover,2023,Truck,25533.04,7,14,7,2,124,21,Multiple,,0,Medium,Widowed,0
+20821,13,61,4,12004,Multiple Injuries,1,3,1,Front-end,2015,4-door Car,13342.31,4,6,5,1,164,65,Back,3,0,High,Married,0
+20822,195,54,28,18645,Back Strain,1,1,0,Single-vehicle,2015,SUV,17297.14,6,3,10,0,133,36,Arm,5,0,Low,Divorced,0
+20823,153,28,13,39608,Neck Injury,1,2,2,Rear-end,2015,Truck,38212.31,7,7,3,2,87,79,Multiple,,0,Medium,Widowed,0
+20824,149,38,1,40969,Whiplash,1,3,1,Rollover,2011,Van,44857.66,3,2,6,1,108,30,Arm,4,0,Low,Single,0
+20825,107,65,52,66870,Neck Injury,0,,2,Side-impact,2015,2-door Car,48098.35,1,4,1,2,15,113,Back,10,0,High,Married,1
+20826,232,31,27,28491,Whiplash,1,3,0,Front-end,2012,2-door Car,21165.66,5,9,10,0,41,17,Neck,2,1,Medium,Married,0
+20827,163,51,4,46618,Multiple Injuries,1,1,2,Front-end,2018,Truck,48459.46,3,14,15,2,31,49,Back,1,0,Low,Divorced,0
+20828,239,69,25,29059,Neck Injury,1,3,2,Single-vehicle,2021,SUV,24680.03,8,9,17,2,143,50,Leg,1,0,High,Divorced,0
+20829,114,79,12,21796,Whiplash,1,2,0,Rear-end,2023,2-door Car,19642.96,4,11,3,0,51,69,Back,,0,Medium,Divorced,0
+20830,156,59,29,16210,Multiple Injuries,0,,2,Side-impact,2010,Truck,18259.32,8,3,10,2,111,23,Multiple,2,0,High,Married,0
+20831,78,37,10,35066,Neck Injury,1,3,2,Rollover,2021,4-door Car,41976.11,5,4,15,2,86,69,Neck,5,0,Low,Divorced,0
+20832,195,63,6,25171,Multiple Injuries,1,1,2,Side-impact,2013,2-door Car,18401.59,8,4,17,2,57,32,Leg,,0,High,Single,0
+20833,95,20,21,141207,Whiplash,0,1,5,Rollover,2021,4-door Car,53669.31,3,3,0,5,44,72,Back,16,0,Medium,Widowed,1
+20834,72,65,12,37833,Fracture,1,2,0,Single-vehicle,2017,4-door Car,42283.77,2,7,4,0,53,80,Neck,6,0,Medium,Single,0
+20835,52,63,15,8925,Back Strain,1,,1,Side-impact,2015,4-door Car,9036.47,3,9,6,1,174,89,Multiple,6,0,High,Married,0
+20836,231,28,4,49025,Back Strain,1,3,0,Single-vehicle,2021,Van,48251.12,3,10,17,0,66,45,Back,2,0,Medium,Divorced,0
+20837,37,49,24,43244,Fracture,1,2,0,Single-vehicle,2022,2-door Car,30138.34,5,6,7,0,35,88,Back,6,0,Medium,Widowed,0
+20838,74,31,66,23319,Neck Injury,0,1,3,Side-impact,2023,Van,14769.33,3,5,1,3,56,58,Multiple,7,0,High,Married,1
+20839,4,63,22,40315,Fracture,1,1,2,Single-vehicle,2020,Van,23140.4,1,1,0,2,26,171,Multiple,16,0,High,Widowed,1
+20840,59,62,24,48319,Fracture,1,3,1,Rear-end,2013,Van,34344.84,7,10,12,1,45,20,Multiple,2,1,Medium,Single,0
+20841,94,71,28,11682,Back Strain,1,3,0,Rollover,2014,SUV,7169.29,3,12,18,0,72,90,Multiple,5,0,Low,Single,0
+20842,56,76,1,38784,Whiplash,1,1,2,Side-impact,2012,4-door Car,37081.03,2,11,3,2,67,65,Neck,,0,High,Widowed,0
+20843,198,60,5,4506,Fracture,0,3,0,Side-impact,2010,SUV,3017.04,5,8,3,0,63,38,Multiple,,0,Medium,Married,0
+20844,80,67,37,14705,Neck Injury,0,,5,Single-vehicle,2020,2-door Car,7207.54,1,5,0,5,52,75,Back,15,0,Medium,Married,1
+20845,37,21,81,108490,Multiple Injuries,1,,4,Side-impact,2023,SUV,79189.23,2,2,0,4,48,103,Leg,13,0,High,Widowed,1
+20846,22,69,24,49233,Whiplash,1,1,2,Side-impact,2017,SUV,49241.39,6,7,4,2,179,78,Back,6,0,Medium,Divorced,0
+20847,144,41,13,21115,Multiple Injuries,1,,0,Side-impact,2015,Truck,15954.8,2,13,4,0,36,33,Back,,0,High,Widowed,0
+20848,48,56,20,5031,Whiplash,1,1,1,Front-end,2020,SUV,4305.12,6,2,13,1,88,31,Leg,,0,Low,Single,0
+20849,91,38,14,70456,Neck Injury,0,,4,Single-vehicle,2022,2-door Car,53123.14,3,4,2,4,59,145,Leg,12,0,Medium,Divorced,1
+20850,114,71,6,17128,Whiplash,1,1,1,Side-impact,2011,2-door Car,15022.07,2,3,1,1,172,22,Arm,6,0,High,Married,0
+20851,52,37,21,133184,Whiplash,0,,2,Rollover,2015,2-door Car,74373.4,2,4,0,2,19,37,Back,24,0,High,Single,1
+20852,32,33,2,31274,Whiplash,1,1,1,Rear-end,2013,Van,25540.62,6,6,15,1,106,40,Arm,1,0,Low,Divorced,0
+20853,141,61,12,30282,Multiple Injuries,1,2,1,Rollover,2013,4-door Car,18708.54,2,10,0,1,115,40,Arm,6,0,Medium,Widowed,0
+20854,117,70,5,6172,Fracture,1,,0,Rear-end,2016,SUV,6779.42,7,15,15,0,34,19,Leg,,0,High,Single,0
+20855,209,25,2,30290,Multiple Injuries,1,1,1,Front-end,2021,Van,18852.81,7,12,8,1,179,45,Neck,4,0,Medium,Married,0
+20856,187,22,11,12280,Back Strain,0,3,0,Rear-end,2020,4-door Car,13320.11,4,12,19,0,157,65,Arm,4,1,High,Widowed,0
+20857,214,44,13,40517,Back Strain,1,,1,Side-impact,2014,4-door Car,46385.7,2,4,6,1,154,51,Leg,3,0,Medium,Married,0
+20858,89,52,85,80787,Multiple Injuries,0,,5,Rollover,2010,Van,56834.2,0,3,0,5,37,65,Back,1,0,Low,Single,1
+20859,221,28,22,44604,Multiple Injuries,1,3,2,Single-vehicle,2018,Van,33707.01,8,10,2,2,90,62,Arm,6,0,Low,Single,0
+20860,57,21,78,137028,Whiplash,1,1,2,Rollover,2022,SUV,96969.16,0,5,1,2,26,107,Multiple,18,0,High,Married,1
+20861,118,80,17,25497,Back Strain,1,,0,Side-impact,2023,Truck,16242.32,2,6,17,0,41,68,Multiple,3,0,Low,Divorced,0
+20862,29,66,21,44776,Fracture,0,,1,Single-vehicle,2022,Truck,44982.16,6,6,5,1,138,86,Neck,1,0,Medium,Single,0
+20863,64,63,4,17950,Multiple Injuries,1,,2,Single-vehicle,2020,4-door Car,15331.34,4,8,1,2,156,85,Leg,1,0,High,Widowed,0
+20864,205,77,15,39078,Neck Injury,1,3,2,Single-vehicle,2013,Truck,32782.34,4,12,1,2,137,51,Neck,3,0,Medium,Widowed,0
+20865,44,22,15,1761,Back Strain,0,2,0,Front-end,2019,Van,1225.45,4,11,7,0,134,50,Arm,1,0,High,Married,0
+20866,231,45,5,17943,Whiplash,1,,2,Single-vehicle,2023,4-door Car,15558.46,6,3,13,2,35,23,Leg,,0,High,Married,0
+20867,229,31,23,27698,Fracture,0,,2,Front-end,2011,2-door Car,23393.16,2,7,5,2,93,20,Back,2,0,Medium,Divorced,0
+20868,132,27,9,9163,Fracture,1,3,0,Rear-end,2022,Van,10297.61,7,6,8,0,37,87,Back,6,0,High,Divorced,0
+20869,152,66,18,42319,Whiplash,0,3,0,Side-impact,2018,SUV,47387.94,5,15,17,0,67,27,Multiple,3,0,Low,Widowed,0
+20870,73,52,14,41400,Whiplash,1,1,2,Front-end,2014,SUV,49065.35,5,13,19,2,170,71,Multiple,4,0,Medium,Divorced,0
+20871,18,25,4,41219,Fracture,0,1,0,Rear-end,2011,Truck,45624.94,8,9,11,0,93,63,Neck,,0,Low,Widowed,0
+20872,41,35,62,37968,Multiple Injuries,0,1,4,Front-end,2020,4-door Car,18459.82,0,4,1,4,10,42,Leg,1,0,High,Divorced,1
+20873,38,44,58,76820,Neck Injury,1,1,5,Rollover,2014,SUV,42155.11,0,3,1,5,26,71,Arm,1,1,Medium,Divorced,1
+20874,13,54,15,21219,Back Strain,1,1,2,Side-impact,2022,Truck,22983.55,2,8,4,2,92,62,Leg,3,0,High,Divorced,0
+20875,51,60,52,95970,Fracture,0,,2,Rollover,2022,Truck,62130.62,3,2,0,2,17,74,Arm,5,0,Medium,Widowed,1
+20876,41,59,18,107273,Fracture,0,,3,Rear-end,2020,2-door Car,47250.03,0,1,1,3,42,94,Multiple,18,0,Low,Single,1
+20877,138,80,13,32535,Fracture,1,1,0,Side-impact,2014,Truck,36594.43,3,11,19,0,121,71,Leg,,0,Low,Widowed,0
+20878,94,27,31,19017,Multiple Injuries,0,1,3,Rear-end,2016,Truck,12697.8,3,3,0,3,37,118,Multiple,23,0,Medium,Married,1
+20879,73,78,17,12457,Fracture,1,,2,Front-end,2020,SUV,12666.65,3,10,10,2,94,61,Leg,2,0,Medium,Widowed,0
+20880,43,73,7,6026,Back Strain,0,1,2,Front-end,2013,4-door Car,7175.97,4,14,17,2,155,25,Arm,6,0,Low,Single,0
+20881,107,55,78,104485,Neck Injury,1,,5,Side-impact,2014,2-door Car,49820.03,0,5,0,5,14,129,Arm,8,1,High,Married,1
+20882,145,50,27,10491,Fracture,1,2,0,Single-vehicle,2017,SUV,11840.75,2,2,20,0,56,80,Multiple,,0,Low,Widowed,0
+20883,50,35,9,17671,Fracture,1,2,1,Single-vehicle,2013,2-door Car,15135.18,8,10,6,1,166,61,Neck,3,0,High,Divorced,0
+20884,77,27,28,145674,Neck Injury,0,1,5,Rollover,2014,Van,102256.24,3,5,2,5,42,69,Back,23,0,Medium,Single,1
+20885,121,61,5,17632,Back Strain,1,,0,Single-vehicle,2020,Truck,19696.86,6,10,12,0,94,37,Back,1,0,High,Married,0
+20886,102,26,29,34551,Multiple Injuries,1,1,2,Single-vehicle,2021,4-door Car,17135.52,1,5,0,2,21,162,Back,17,1,Low,Single,1
+20887,15,20,33,65298,Multiple Injuries,0,,2,Single-vehicle,2018,Truck,21647.29,3,4,1,2,34,59,Arm,2,1,Low,Single,1
+20888,215,36,7,25423,Whiplash,1,,0,Rollover,2022,SUV,29245.64,3,10,9,0,111,46,Arm,,0,High,Married,0
+20889,40,46,85,87940,Neck Injury,1,,2,Single-vehicle,2014,Truck,26542.49,0,4,1,2,21,30,Arm,12,1,Low,Divorced,1
+20890,89,22,65,118469,Whiplash,1,1,5,Side-impact,2021,SUV,51455.38,0,1,2,5,35,124,Neck,10,1,Medium,Divorced,1
+20891,79,57,44,128059,Multiple Injuries,0,,4,Single-vehicle,2016,Van,87912.86,1,4,1,4,45,81,Multiple,10,0,Medium,Married,1
+20892,123,68,1,35600,Multiple Injuries,1,3,2,Rollover,2015,4-door Car,40535.0,6,3,15,2,165,77,Leg,,0,Medium,Single,0
+20893,235,42,1,46430,Whiplash,1,,0,Front-end,2016,2-door Car,31554.79,7,14,11,0,146,81,Multiple,6,0,Low,Divorced,0
+20894,24,68,15,24672,Whiplash,1,1,1,Single-vehicle,2011,Van,22007.29,4,13,2,1,65,77,Back,4,0,Medium,Single,0
+20895,157,43,5,29556,Neck Injury,1,,2,Front-end,2014,4-door Car,34456.83,4,10,18,2,49,72,Neck,,0,High,Divorced,0
+20896,101,49,27,3973,Whiplash,1,1,0,Rollover,2010,4-door Car,4397.92,3,4,11,0,157,15,Leg,,0,Medium,Divorced,0
+20897,123,28,7,9913,Multiple Injuries,1,1,2,Side-impact,2020,4-door Car,6917.02,6,11,10,2,101,15,Leg,,0,High,Widowed,0
+20898,18,46,19,107101,Whiplash,1,1,2,Single-vehicle,2015,4-door Car,57913.28,0,3,2,2,51,45,Arm,3,0,Low,Single,1
+20899,115,23,24,3858,Whiplash,1,,1,Rear-end,2015,Truck,2438.04,6,4,6,1,41,19,Leg,6,0,High,Single,0
+20900,152,68,10,37816,Neck Injury,1,1,2,Side-impact,2016,Van,25885.41,6,10,14,2,135,90,Leg,1,0,Medium,Widowed,0
+20901,111,71,24,6773,Whiplash,1,3,0,Front-end,2011,SUV,8035.78,3,14,9,0,167,25,Neck,6,0,Low,Divorced,0
+20902,175,57,13,15534,Back Strain,1,,1,Rollover,2023,Van,11308.77,8,14,11,1,142,47,Neck,6,0,Medium,Divorced,0
+20903,117,20,24,29132,Fracture,1,1,2,Front-end,2013,Truck,34896.45,4,10,16,2,79,85,Back,1,0,High,Single,0
+20904,19,46,27,30119,Whiplash,1,2,1,Single-vehicle,2021,2-door Car,26185.2,4,7,2,1,123,65,Multiple,,0,Medium,Divorced,0
+20905,64,60,49,12223,Whiplash,1,,3,Side-impact,2020,SUV,4276.4,0,1,1,3,59,159,Leg,13,0,High,Widowed,1
+20906,19,61,23,12609,Fracture,0,,2,Front-end,2012,Van,12263.38,3,7,8,2,51,37,Leg,,0,Low,Single,0
+20907,54,68,16,25693,Neck Injury,0,1,3,Rear-end,2019,Truck,18792.16,1,3,2,3,53,180,Leg,9,0,Low,Widowed,1
+20908,57,65,34,38852,Neck Injury,0,,4,Single-vehicle,2016,4-door Car,25414.98,2,1,0,4,52,46,Leg,2,0,High,Single,1
+20909,115,57,25,5787,Multiple Injuries,0,,2,Rear-end,2014,4-door Car,4277.42,3,1,2,2,49,102,Leg,3,0,High,Married,1
+20910,97,40,25,16966,Whiplash,1,2,0,Rollover,2010,Van,10644.85,5,3,1,0,45,67,Arm,4,0,High,Single,0
+20911,50,65,66,130173,Neck Injury,0,,5,Side-impact,2021,2-door Car,71657.23,1,2,2,5,22,175,Neck,10,0,Medium,Widowed,1
+20912,200,72,28,11300,Back Strain,1,,0,Front-end,2016,2-door Car,11070.95,8,2,2,0,156,42,Arm,2,0,High,Divorced,0
+20913,8,60,33,44177,Whiplash,0,,4,Front-end,2016,4-door Car,20565.06,0,1,0,4,57,38,Neck,19,0,High,Widowed,1
+20914,68,18,5,8644,Fracture,0,1,0,Front-end,2018,Van,8382.6,2,6,10,0,146,57,Back,4,0,Low,Married,0
+20915,157,67,14,21426,Fracture,0,,0,Rollover,2014,2-door Car,18243.13,8,4,0,0,66,73,Multiple,4,0,Low,Single,0
+20916,35,23,26,23560,Whiplash,1,,2,Single-vehicle,2018,Van,14222.5,3,8,5,2,55,36,Arm,,0,High,Single,0
+20917,150,24,14,7974,Back Strain,1,1,2,Rear-end,2017,Truck,6561.46,6,10,2,2,180,55,Multiple,3,0,High,Single,0
+20918,198,67,11,16488,Multiple Injuries,1,3,2,Front-end,2022,SUV,18381.61,2,10,12,2,69,80,Leg,3,0,Low,Single,0
+20919,41,28,24,32245,Neck Injury,0,,2,Front-end,2011,Truck,23482.45,4,10,4,2,88,32,Leg,1,0,High,Married,0
+20920,197,73,17,8189,Neck Injury,0,2,2,Side-impact,2010,4-door Car,7873.45,3,13,0,2,62,16,Back,,0,Low,Widowed,0
+20921,223,77,5,46577,Back Strain,1,,2,Rear-end,2016,2-door Car,33366.74,8,14,4,2,158,26,Leg,,0,High,Married,0
+20922,118,47,15,24321,Whiplash,1,3,2,Rollover,2021,SUV,17864.92,8,3,0,2,71,26,Arm,6,0,High,Single,0
+20923,46,55,24,35792,Back Strain,1,1,1,Rear-end,2022,Truck,26799.79,7,10,8,1,47,64,Arm,1,0,Low,Single,0
+20924,148,74,12,28373,Neck Injury,1,2,0,Single-vehicle,2010,SUV,23546.72,7,8,4,0,51,88,Leg,3,0,Medium,Single,0
+20925,116,43,7,45882,Back Strain,1,3,0,Rollover,2016,2-door Car,43153.48,4,2,9,0,126,36,Neck,1,0,Medium,Married,0
+20926,207,44,22,10007,Multiple Injuries,1,3,2,Rollover,2010,Van,10179.68,4,12,4,2,55,80,Multiple,5,0,Low,Widowed,0
+20927,31,66,49,27186,Neck Injury,1,1,4,Rear-end,2012,SUV,11154.46,2,2,0,4,56,102,Multiple,15,1,Low,Married,1
+20928,26,22,40,25328,Fracture,0,1,5,Front-end,2014,Truck,12735.78,2,3,1,5,39,129,Arm,23,0,High,Divorced,1
+20929,236,76,21,22987,Whiplash,1,1,1,Rollover,2016,4-door Car,18905.23,5,15,8,1,130,64,Leg,4,0,Low,Single,0
+20930,37,43,12,145374,Neck Injury,1,,4,Single-vehicle,2015,Truck,110868.97,2,5,0,4,31,77,Arm,13,0,Medium,Widowed,1
+20931,110,35,11,123803,Neck Injury,1,1,3,Single-vehicle,2020,Van,51972.33,0,3,0,3,34,61,Back,10,0,Low,Married,1
+20932,215,25,10,21757,Multiple Injuries,1,,0,Rear-end,2010,Truck,18965.21,5,5,14,0,87,28,Multiple,5,0,Medium,Married,0
+20933,16,25,57,148912,Neck Injury,0,1,4,Rollover,2014,2-door Car,56319.89,2,3,2,4,21,140,Neck,17,0,Medium,Married,1
+20934,47,73,21,45348,Back Strain,0,2,2,Side-impact,2016,Truck,49529.7,3,9,14,2,145,31,Neck,3,0,Low,Divorced,0
+20935,171,70,2,42241,Back Strain,1,2,2,Side-impact,2017,2-door Car,26938.31,4,7,20,2,162,20,Leg,,0,Low,Divorced,0
+20936,222,78,7,8858,Whiplash,1,1,2,Side-impact,2012,2-door Car,8994.23,2,14,6,2,131,82,Back,5,0,Medium,Divorced,0
+20937,45,51,25,26609,Neck Injury,0,3,2,Side-impact,2019,4-door Car,18942.74,7,12,15,2,93,59,Back,,0,Low,Married,0
+20938,203,70,15,15866,Back Strain,1,,2,Front-end,2023,4-door Car,15263.63,3,2,9,2,123,75,Back,6,0,Low,Widowed,0
+20939,135,40,2,31771,Back Strain,1,3,1,Rollover,2023,2-door Car,19931.12,3,8,19,1,157,30,Neck,6,0,Low,Widowed,0
+20940,51,26,55,63264,Fracture,1,,2,Rollover,2022,4-door Car,49461.61,3,4,2,2,58,97,Leg,18,1,Medium,Divorced,1
+20941,27,33,29,42128,Back Strain,1,,2,Side-impact,2019,4-door Car,28528.69,2,3,0,2,32,173,Leg,22,1,Medium,Single,1
+20942,216,74,20,23120,Fracture,1,2,0,Rollover,2014,SUV,25428.99,7,14,15,0,92,23,Neck,,0,Low,Single,0
+20943,86,32,28,37627,Neck Injury,1,3,2,Rollover,2018,4-door Car,29889.96,2,12,2,2,86,64,Multiple,,0,High,Widowed,0
+20944,104,22,11,48873,Whiplash,1,2,1,Rear-end,2014,Van,36696.6,2,14,5,1,47,62,Leg,,1,Medium,Widowed,0
+20945,151,77,22,6985,Neck Injury,1,1,2,Side-impact,2010,Truck,5536.48,6,9,11,2,77,22,Back,,0,High,Single,0
+20946,111,61,73,30190,Multiple Injuries,0,,3,Rollover,2018,Truck,13698.43,1,5,0,3,58,140,Neck,20,0,High,Widowed,1
+20947,22,47,72,131844,Multiple Injuries,0,,3,Rollover,2017,SUV,68417.09,3,1,1,3,31,177,Back,17,0,High,Married,1
+20948,181,54,29,46762,Multiple Injuries,1,,2,Front-end,2021,4-door Car,30629.92,8,8,10,2,109,39,Back,,0,Low,Married,0
+20949,16,57,18,97267,Whiplash,1,1,5,Rear-end,2021,4-door Car,68454.29,2,3,2,5,50,146,Arm,10,0,High,Widowed,1
+20950,85,52,22,29525,Neck Injury,1,,1,Front-end,2010,2-door Car,28221.52,4,3,13,1,81,64,Neck,3,0,Medium,Married,0
+20951,184,32,16,14053,Multiple Injuries,0,2,2,Rollover,2012,4-door Car,12029.01,3,9,14,2,50,29,Leg,4,0,Low,Single,0
+20952,157,47,24,1521,Neck Injury,0,1,2,Single-vehicle,2019,Van,1059.62,5,12,6,2,139,53,Multiple,,0,High,Divorced,0
+20953,95,77,10,28128,Whiplash,1,,1,Rollover,2019,Van,29597.17,8,6,7,1,108,47,Multiple,6,0,High,Married,0
+20954,68,71,23,17939,Neck Injury,1,1,2,Single-vehicle,2019,Truck,20245.07,5,6,0,2,164,86,Back,,0,High,Widowed,0
+20955,61,54,22,35942,Fracture,1,3,1,Rear-end,2011,Truck,23716.52,3,3,0,1,176,72,Leg,,0,Medium,Divorced,0
+20956,81,65,62,102135,Whiplash,0,,3,Side-impact,2016,Van,32544.93,0,1,1,3,27,175,Back,14,1,High,Single,1
+20957,42,75,24,24315,Neck Injury,0,1,2,Rollover,2019,2-door Car,27190.61,4,15,12,2,121,82,Multiple,3,0,Medium,Single,0
+20958,162,31,3,18110,Back Strain,1,1,1,Front-end,2010,4-door Car,18426.16,5,8,7,1,51,24,Back,4,0,Medium,Married,0
+20959,195,26,2,17296,Fracture,0,1,1,Single-vehicle,2018,2-door Car,14596.9,7,3,0,1,107,44,Neck,5,0,High,Divorced,0
+20960,235,27,19,19388,Whiplash,1,1,0,Front-end,2013,4-door Car,21940.87,7,3,20,0,154,71,Leg,,0,Low,Married,0
+20961,102,70,56,17302,Back Strain,0,1,5,Single-vehicle,2018,4-door Car,8571.79,1,4,1,5,56,70,Neck,7,0,Low,Single,1
+20962,52,56,23,61498,Fracture,0,,3,Rollover,2011,SUV,19124.85,1,3,1,3,39,142,Neck,3,0,Medium,Widowed,1
+20963,62,59,88,96061,Back Strain,1,1,3,Single-vehicle,2012,Van,71980.67,0,2,1,3,51,124,Leg,7,0,Medium,Married,1
+20964,28,37,26,17233,Neck Injury,0,1,5,Rear-end,2012,SUV,5756.7,0,1,1,5,55,71,Neck,6,0,Medium,Widowed,1
+20965,72,60,29,36813,Back Strain,1,1,1,Front-end,2019,2-door Car,36272.43,7,9,10,1,96,67,Arm,,0,Medium,Married,0
+20966,118,27,26,45409,Fracture,1,,2,Rollover,2015,Van,51009.11,2,4,4,2,111,20,Leg,4,0,High,Divorced,0
+20967,191,65,5,17213,Multiple Injuries,1,2,2,Rollover,2011,Van,18274.23,2,14,5,2,55,31,Neck,,1,Low,Divorced,0
+20968,147,44,26,49676,Whiplash,1,1,1,Single-vehicle,2015,Van,55291.11,8,15,15,1,104,19,Multiple,1,0,Medium,Divorced,0
+20969,41,67,24,134496,Neck Injury,0,,3,Front-end,2010,4-door Car,101229.49,3,3,0,3,24,172,Back,15,0,Low,Widowed,1
+20970,87,40,43,105270,Whiplash,1,,3,Front-end,2023,Van,70532.9,0,5,0,3,22,104,Multiple,10,0,Medium,Divorced,1
+20971,60,21,31,7706,Fracture,1,1,4,Rollover,2012,4-door Car,2586.79,2,2,2,4,38,157,Back,9,0,High,Divorced,1
+20972,74,29,15,33637,Whiplash,1,1,1,Front-end,2012,Van,31630.33,2,8,2,1,132,59,Back,1,0,Low,Divorced,0
+20973,42,69,62,62243,Fracture,0,1,4,Side-impact,2012,Van,42245.91,3,2,1,4,25,148,Leg,22,0,High,Married,1
+20974,49,24,52,72950,Multiple Injuries,1,,4,Side-impact,2019,4-door Car,25426.58,1,1,0,4,51,167,Neck,2,0,High,Single,1
+20975,20,26,32,24993,Whiplash,0,1,2,Rear-end,2014,Van,16385.77,1,4,2,2,36,167,Neck,16,1,High,Divorced,1
+20976,143,21,13,21270,Neck Injury,1,3,0,Single-vehicle,2023,SUV,13305.41,5,4,18,0,158,78,Arm,4,0,High,Widowed,0
+20977,228,43,24,21368,Whiplash,1,,1,Side-impact,2012,4-door Car,22105.89,3,6,5,1,58,33,Neck,3,0,Medium,Single,0
+20978,21,59,42,144433,Multiple Injuries,0,,4,Single-vehicle,2016,Van,96245.74,0,1,1,4,49,144,Multiple,5,1,Medium,Single,1
+20979,137,62,7,8267,Back Strain,1,,0,Single-vehicle,2013,SUV,9301.28,5,8,0,0,73,15,Back,,0,High,Widowed,0
+20980,13,20,51,17166,Multiple Injuries,0,,4,Side-impact,2016,Van,7246.38,1,5,2,4,10,120,Multiple,18,0,Low,Single,1
+20981,142,62,14,11748,Whiplash,1,1,0,Single-vehicle,2021,SUV,8298.63,6,5,16,0,128,41,Neck,3,0,High,Widowed,0
+20982,59,26,41,118784,Multiple Injuries,0,,2,Side-impact,2021,2-door Car,93432.38,1,2,2,2,42,70,Multiple,7,1,High,Married,1
+20983,53,47,24,40327,Neck Injury,1,,1,Single-vehicle,2016,4-door Car,32068.84,8,13,0,1,133,76,Neck,,0,High,Single,0
+20984,214,35,8,5919,Multiple Injuries,1,2,1,Front-end,2013,SUV,3966.13,6,13,3,1,120,90,Arm,6,0,Low,Single,0
+20985,216,64,5,46973,Multiple Injuries,1,2,2,Single-vehicle,2014,Van,39019.69,3,11,11,2,177,27,Multiple,,0,Low,Divorced,0
+20986,160,35,22,29518,Fracture,1,,1,Rollover,2019,Van,30784.45,3,11,19,1,35,71,Leg,3,0,Low,Widowed,0
+20987,107,49,1,37859,Back Strain,0,2,1,Single-vehicle,2018,Van,38298.2,5,6,17,1,120,88,Leg,2,0,Low,Widowed,0
+20988,79,71,15,35012,Neck Injury,1,2,2,Rear-end,2014,Van,33223.41,8,10,3,2,127,52,Back,4,0,High,Widowed,0
+20989,89,79,6,8750,Back Strain,1,1,1,Front-end,2018,Van,5982.59,5,2,12,1,132,52,Leg,,0,Medium,Single,0
+20990,6,53,29,36364,Whiplash,1,,2,Single-vehicle,2014,SUV,39371.26,4,9,9,2,168,85,Arm,4,0,Low,Single,0
+20991,58,70,57,8335,Fracture,0,,2,Front-end,2015,2-door Car,5332.97,3,4,0,2,47,121,Multiple,21,0,Medium,Married,1
+20992,144,60,28,20280,Whiplash,1,3,1,Rear-end,2022,2-door Car,23289.32,2,12,3,1,165,75,Back,,0,Medium,Divorced,0
+20993,37,21,8,18785,Neck Injury,1,2,0,Side-impact,2016,SUV,18049.98,2,8,15,0,100,58,Neck,4,0,Medium,Married,0
+20994,38,25,11,23557,Back Strain,1,2,0,Front-end,2013,Truck,18592.5,5,14,5,0,77,38,Neck,,0,Medium,Widowed,0
+20995,236,42,10,36467,Whiplash,1,2,2,Side-impact,2023,SUV,26755.93,5,7,5,2,54,44,Leg,2,0,High,Divorced,0
+20996,22,64,86,19773,Back Strain,0,,5,Rollover,2020,Truck,7194.66,1,1,0,5,55,150,Back,8,1,Medium,Divorced,1
+20997,145,64,8,41467,Neck Injury,1,3,1,Rear-end,2023,Truck,38667.41,3,4,18,1,108,36,Neck,2,0,High,Divorced,0
+20998,163,23,15,5362,Neck Injury,0,3,2,Side-impact,2022,SUV,3368.93,4,11,2,2,96,72,Back,2,0,Medium,Widowed,0
+20999,193,65,28,48988,Whiplash,1,2,0,Front-end,2013,4-door Car,39868.6,4,13,18,0,147,40,Arm,6,0,High,Single,0
+21000,16,53,37,115437,Multiple Injuries,0,,3,Rear-end,2012,SUV,48463.1,1,4,0,3,42,151,Back,17,0,Medium,Widowed,1
+21001,37,55,65,53222,Multiple Injuries,0,,4,Rear-end,2017,2-door Car,20797.54,3,3,1,4,30,84,Multiple,11,0,High,Single,1
+21002,181,48,7,20171,Fracture,1,1,2,Side-impact,2023,Van,17902.05,7,8,5,2,131,90,Multiple,2,0,High,Divorced,0
+21003,167,68,14,18169,Multiple Injuries,1,3,2,Rear-end,2013,Van,17170.96,8,2,1,2,58,21,Back,4,0,High,Divorced,0
+21004,91,25,79,112373,Multiple Injuries,1,1,4,Rollover,2022,Van,43274.91,2,4,1,4,57,161,Leg,17,0,Medium,Married,1
+21005,230,41,27,33130,Fracture,1,2,2,Single-vehicle,2019,Van,22390.95,6,13,3,2,43,37,Neck,,0,Low,Divorced,0
+21006,54,58,20,30612,Fracture,1,2,2,Single-vehicle,2018,2-door Car,28085.67,4,7,3,2,98,41,Neck,6,0,Low,Married,0
+21007,59,51,17,23394,Whiplash,1,1,0,Single-vehicle,2023,Van,22151.16,6,9,17,0,50,50,Back,2,0,Low,Widowed,0
+21008,18,41,11,10686,Fracture,1,2,2,Rear-end,2022,SUV,7743.45,8,14,11,2,52,55,Back,4,0,Low,Widowed,0
+21009,96,27,25,68211,Whiplash,1,,2,Side-impact,2015,Truck,28942.6,1,5,1,2,29,64,Neck,21,1,High,Single,1
+21010,89,70,18,7623,Multiple Injuries,1,1,1,Rollover,2022,4-door Car,6072.82,3,6,6,1,148,41,Arm,2,0,Medium,Married,0
+21011,26,31,23,23851,Fracture,1,3,0,Rear-end,2023,SUV,17301.31,3,14,19,0,45,15,Leg,4,0,Medium,Married,0
+21012,43,44,58,67759,Whiplash,0,,4,Side-impact,2019,Van,32074.31,0,1,1,4,28,93,Back,13,1,Medium,Widowed,1
+21013,4,30,79,115578,Whiplash,1,1,5,Rollover,2014,2-door Car,34944.2,1,3,0,5,43,51,Neck,13,1,Low,Widowed,1
+21014,88,58,29,14417,Back Strain,1,3,1,Rollover,2010,4-door Car,12193.28,4,2,11,1,61,19,Neck,,0,Medium,Married,0
+21015,59,45,5,34365,Multiple Injuries,1,,1,Rollover,2010,Van,34566.36,5,3,16,1,178,44,Neck,6,0,Medium,Widowed,0
+21016,183,66,28,44206,Neck Injury,1,3,0,Rear-end,2022,4-door Car,41633.24,3,10,17,0,101,80,Leg,2,0,High,Widowed,0
+21017,63,27,68,74699,Multiple Injuries,1,,5,Single-vehicle,2013,Van,52515.04,0,1,1,5,27,38,Neck,7,0,High,Widowed,1
+21018,61,48,55,139209,Whiplash,0,,3,Single-vehicle,2019,2-door Car,69931.85,3,4,0,3,26,54,Leg,8,0,Low,Widowed,1
+21019,53,52,5,26945,Neck Injury,0,,0,Rollover,2020,Truck,31847.19,4,3,20,0,73,44,Back,4,0,Low,Divorced,0
+21020,22,19,2,47352,Fracture,1,3,1,Single-vehicle,2019,SUV,31243.93,3,4,8,1,125,45,Neck,5,0,High,Married,0
+21021,36,54,69,12382,Neck Injury,0,1,3,Side-impact,2017,4-door Car,8323.23,2,5,1,3,23,76,Leg,6,0,Low,Divorced,1
+21022,183,59,22,15023,Whiplash,0,,2,Rollover,2013,2-door Car,16481.17,2,2,6,2,108,63,Back,,0,High,Widowed,0
+21023,173,28,2,10925,Multiple Injuries,1,,1,Rear-end,2018,2-door Car,11664.18,3,8,13,1,64,23,Leg,1,0,Medium,Widowed,0
+21024,13,21,4,33435,Fracture,1,3,0,Side-impact,2020,4-door Car,20582.52,5,5,19,0,148,26,Neck,,0,Low,Married,0
+21025,103,54,2,49709,Fracture,1,3,1,Rear-end,2021,Truck,44607.29,3,3,0,1,94,55,Neck,5,0,High,Married,0
+21026,23,48,27,1412,Whiplash,1,2,0,Rollover,2012,2-door Car,1680.21,3,15,7,0,107,52,Back,1,0,Medium,Married,0
+21027,76,37,20,42202,Neck Injury,1,,4,Front-end,2016,2-door Car,19098.32,3,4,0,4,34,35,Back,7,0,Low,Widowed,1
+21028,172,47,20,20667,Whiplash,1,,2,Single-vehicle,2011,2-door Car,14061.04,4,15,11,2,179,84,Leg,3,0,High,Single,0
+21029,56,54,61,79851,Whiplash,1,1,4,Single-vehicle,2010,Van,43078.4,3,5,2,4,36,62,Leg,7,0,Medium,Widowed,1
+21030,136,65,8,29725,Fracture,1,1,2,Single-vehicle,2010,Van,19788.56,2,9,9,2,175,31,Back,,0,Medium,Married,0
+21031,207,38,8,19258,Fracture,1,2,1,Side-impact,2014,4-door Car,22468.87,2,10,5,1,60,43,Neck,4,0,Low,Single,0
+21032,57,65,24,33221,Back Strain,1,1,1,Front-end,2016,Truck,37925.01,2,5,6,1,30,22,Arm,,0,Low,Single,0
+21033,6,51,17,38469,Back Strain,1,1,0,Side-impact,2019,4-door Car,28900.74,5,14,0,0,35,89,Arm,6,0,Low,Widowed,0
+21034,154,61,18,38825,Multiple Injuries,1,3,0,Rollover,2023,Truck,32338.23,6,14,10,0,106,84,Leg,,0,Medium,Married,0
+21035,3,58,85,140017,Whiplash,0,,3,Single-vehicle,2015,Van,72428.14,0,2,1,3,15,54,Leg,17,1,High,Divorced,1
+21036,42,66,19,21253,Fracture,0,,2,Rear-end,2016,Truck,16064.39,8,12,0,2,47,61,Leg,6,0,Medium,Divorced,0
+21037,233,63,9,27504,Multiple Injuries,1,,0,Side-impact,2021,4-door Car,18078.22,6,4,8,0,34,32,Back,4,0,High,Widowed,0
+21038,202,36,1,10783,Back Strain,1,1,2,Rollover,2020,SUV,8712.56,2,9,8,2,113,32,Back,6,0,Low,Divorced,0
+21039,10,18,10,6714,Back Strain,0,,2,Front-end,2011,SUV,7857.06,6,13,10,2,57,85,Multiple,,0,Low,Divorced,0
+21040,234,43,4,3077,Whiplash,0,1,0,Rear-end,2011,4-door Car,2334.52,5,2,1,0,51,31,Back,4,0,Low,Widowed,0
+21041,12,28,13,74334,Neck Injury,1,1,2,Side-impact,2010,4-door Car,40800.39,3,4,1,2,24,96,Arm,10,0,Medium,Married,1
+21042,82,42,27,2648,Multiple Injuries,0,,0,Rollover,2015,2-door Car,1599.67,5,13,20,0,82,54,Arm,1,0,Medium,Married,0
+21043,41,68,22,38087,Fracture,1,,5,Side-impact,2022,4-door Car,20054.01,0,5,1,5,36,129,Leg,12,1,Low,Widowed,1
+21044,110,72,18,29966,Whiplash,1,3,1,Single-vehicle,2016,SUV,26489.43,8,3,5,1,178,22,Multiple,2,0,High,Widowed,0
+21045,43,26,8,21526,Fracture,1,2,0,Front-end,2022,Van,16883.77,5,13,12,0,170,34,Leg,1,0,Low,Divorced,0
+21046,207,29,1,27192,Back Strain,1,,1,Rollover,2018,4-door Car,26802.91,2,14,3,1,55,78,Neck,4,0,High,Widowed,0
+21047,29,41,85,80366,Whiplash,0,,2,Front-end,2023,2-door Car,45335.87,2,5,1,2,44,35,Neck,13,0,Low,Married,1
+21048,105,43,49,56399,Multiple Injuries,1,1,2,Rollover,2021,2-door Car,39539.85,1,2,0,2,17,132,Back,2,0,Medium,Married,1
+21049,94,61,74,105938,Whiplash,0,,3,Rear-end,2010,SUV,40423.59,1,1,2,3,38,170,Neck,19,0,Low,Married,1
+21050,127,70,4,16774,Fracture,0,3,0,Side-impact,2020,SUV,15999.32,5,14,20,0,172,68,Multiple,,0,Low,Divorced,0
+21051,83,38,69,142332,Whiplash,0,1,2,Rear-end,2021,Truck,87440.69,0,2,1,2,31,87,Back,11,0,High,Widowed,1
+21052,6,48,5,31669,Back Strain,1,,0,Side-impact,2017,4-door Car,27893.07,5,3,13,0,37,85,Multiple,,0,High,Widowed,0
+21053,131,67,4,36092,Multiple Injuries,0,1,0,Front-end,2021,SUV,31343.92,5,10,3,0,31,38,Arm,4,0,High,Single,0
+21054,84,36,47,55896,Multiple Injuries,1,,3,Rollover,2016,Van,41260.72,1,2,0,3,35,179,Leg,2,0,Medium,Divorced,1
+21055,126,19,13,29998,Neck Injury,1,2,2,Side-impact,2016,Truck,30419.66,3,11,11,2,66,26,Neck,5,0,Low,Widowed,0
+21056,61,30,12,4042,Neck Injury,1,3,2,Single-vehicle,2012,SUV,4284.95,8,4,9,2,84,29,Multiple,6,0,Low,Married,0
+21057,39,26,64,24554,Multiple Injuries,1,1,3,Rollover,2022,SUV,7941.39,0,3,0,3,34,151,Arm,24,0,High,Married,1
+21058,112,59,52,65993,Fracture,0,,2,Single-vehicle,2012,Van,19901.52,0,1,1,2,41,137,Arm,9,0,Low,Divorced,1
+21059,147,39,11,49788,Multiple Injuries,1,1,2,Rear-end,2017,SUV,52887.65,5,9,10,2,55,32,Leg,2,0,Medium,Married,0
+21060,169,20,25,45003,Back Strain,1,1,2,Rear-end,2017,SUV,37353.0,3,6,9,2,141,62,Neck,3,0,Medium,Single,0
+21061,27,23,74,126594,Back Strain,0,1,4,Rear-end,2010,Truck,85748.36,3,5,2,4,58,88,Leg,16,0,Medium,Married,1
+21062,204,29,29,29986,Neck Injury,1,,1,Rollover,2015,Van,27045.96,4,13,14,1,76,64,Arm,,0,Low,Widowed,0
+21063,67,39,15,122622,Back Strain,0,1,3,Single-vehicle,2015,Truck,37417.22,3,2,0,3,40,47,Arm,23,0,Medium,Married,1
+21064,38,31,29,35669,Back Strain,1,2,2,Side-impact,2019,2-door Car,22516.8,7,13,0,2,97,81,Leg,4,1,Medium,Married,0
+21065,94,68,1,46043,Back Strain,1,1,1,Front-end,2015,Truck,33151.37,5,13,2,1,113,72,Arm,2,0,Low,Widowed,0
+21066,231,47,16,47575,Fracture,1,,1,Side-impact,2013,Truck,52823.62,6,13,0,1,91,82,Back,6,0,Low,Single,0
+21067,50,78,21,10648,Whiplash,1,,0,Front-end,2012,4-door Car,11729.3,8,7,20,0,155,69,Multiple,3,0,High,Divorced,0
+21068,35,55,61,65998,Fracture,0,,2,Single-vehicle,2021,Van,47371.57,0,2,2,2,21,77,Neck,1,1,Low,Divorced,1
+21069,51,37,73,25298,Neck Injury,0,,2,Rear-end,2010,2-door Car,13288.75,0,2,0,2,35,79,Leg,15,1,High,Married,1
+21070,53,49,33,71533,Whiplash,1,1,3,Single-vehicle,2018,4-door Car,51961.98,3,2,2,3,27,143,Multiple,14,1,Low,Widowed,1
+21071,89,34,2,11241,Back Strain,1,3,2,Single-vehicle,2017,2-door Car,8936.93,7,11,7,2,87,31,Back,1,1,High,Single,0
+21072,62,40,21,4129,Back Strain,1,2,0,Single-vehicle,2023,SUV,2788.16,5,13,13,0,145,65,Leg,6,0,Low,Widowed,0
+21073,197,58,19,25486,Whiplash,0,3,2,Single-vehicle,2012,2-door Car,21941.14,8,2,13,2,156,61,Neck,6,0,High,Married,0
+21074,48,29,25,6095,Back Strain,1,2,0,Side-impact,2015,4-door Car,5923.23,4,6,17,0,176,19,Back,1,0,Low,Married,0
+21075,9,22,29,103104,Whiplash,1,1,4,Side-impact,2022,Truck,74931.19,0,1,2,4,56,87,Multiple,11,0,High,Divorced,1
+21076,59,57,7,17095,Multiple Injuries,0,,0,Side-impact,2021,2-door Car,14299.43,3,11,13,0,63,15,Back,,0,Medium,Divorced,0
+21077,113,57,17,121478,Fracture,1,1,4,Rollover,2011,SUV,91574.58,1,1,0,4,19,92,Multiple,16,0,Medium,Divorced,1
+21078,117,20,59,52776,Fracture,0,1,2,Rear-end,2016,4-door Car,30777.83,3,3,2,2,60,55,Neck,19,0,Medium,Divorced,1
+21079,52,28,64,76845,Back Strain,0,,5,Rear-end,2022,2-door Car,32731.15,0,2,2,5,11,138,Multiple,4,0,High,Married,1
+21080,231,52,29,18601,Neck Injury,1,,0,Side-impact,2011,4-door Car,13292.85,7,3,2,0,120,44,Neck,2,0,High,Single,0
+21081,176,71,2,34909,Whiplash,1,3,1,Single-vehicle,2012,Van,34302.52,4,9,19,1,62,62,Back,2,0,High,Divorced,0
+21082,178,38,23,36369,Back Strain,1,3,0,Side-impact,2013,4-door Car,28422.62,6,9,15,0,40,70,Multiple,3,0,High,Widowed,0
+21083,97,73,20,4746,Multiple Injuries,0,3,2,Single-vehicle,2021,4-door Car,3672.94,5,6,1,2,163,57,Multiple,6,0,Low,Divorced,0
+21084,187,68,16,9845,Neck Injury,1,,2,Front-end,2020,2-door Car,8907.26,5,9,4,2,179,36,Multiple,1,0,Medium,Married,0
+21085,50,29,28,23961,Fracture,0,,0,Side-impact,2018,Van,19446.78,8,12,20,0,133,36,Leg,2,0,Low,Single,0
+21086,22,70,30,69404,Fracture,1,,4,Side-impact,2016,Truck,40592.03,1,5,0,4,60,33,Neck,20,0,Low,Widowed,1
+21087,73,76,27,23458,Whiplash,1,,2,Rear-end,2019,2-door Car,19160.12,3,4,2,2,152,51,Multiple,,0,Low,Married,0
+21088,57,52,20,12641,Fracture,0,,1,Rollover,2012,2-door Car,8294.87,6,5,12,1,31,20,Leg,,0,Medium,Divorced,0
+21089,181,65,14,4597,Neck Injury,1,1,1,Rollover,2013,2-door Car,3534.3,7,10,11,1,32,16,Arm,1,0,Medium,Married,0
+21090,178,25,7,13991,Neck Injury,1,,2,Front-end,2016,SUV,16259.14,6,6,9,2,53,70,Neck,1,0,High,Married,0
+21091,124,48,22,26451,Whiplash,1,2,0,Rollover,2016,SUV,22567.83,7,5,8,0,104,38,Leg,,0,Low,Widowed,0
+21092,12,51,89,54489,Fracture,0,,2,Side-impact,2011,4-door Car,40381.93,2,5,0,2,38,108,Leg,9,0,Medium,Widowed,1
+21093,209,30,17,26475,Multiple Injuries,1,1,0,Rear-end,2018,SUV,21586.69,4,14,17,0,124,43,Arm,6,0,Low,Married,0
+21094,193,63,9,5143,Neck Injury,1,1,2,Side-impact,2016,SUV,4131.59,6,15,10,2,110,76,Multiple,2,0,High,Single,0
+21095,14,55,25,15442,Neck Injury,1,,2,Front-end,2018,4-door Car,13224.6,4,9,20,2,135,27,Arm,3,0,Low,Widowed,0
+21096,27,52,25,30581,Whiplash,1,2,1,Front-end,2022,SUV,23053.31,5,15,14,1,63,64,Neck,3,0,High,Divorced,0
+21097,197,56,19,3199,Multiple Injuries,1,,1,Rollover,2020,2-door Car,3693.89,3,11,3,1,32,81,Leg,,0,Low,Divorced,0
+21098,231,45,2,23115,Back Strain,1,,0,Rear-end,2017,Truck,20029.71,5,11,16,0,92,42,Arm,,0,High,Single,0
+21099,40,29,24,13019,Back Strain,1,2,2,Single-vehicle,2015,SUV,12829.23,8,3,19,2,34,80,Multiple,5,0,Low,Widowed,0
